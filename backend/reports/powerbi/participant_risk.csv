@@ -1,0 +1,1001 @@
+participant_id,age,age_group,salary_band,employment_status,join_date,plan_type,employer_sector,balance,risk_profile,risk_score,risk_band
+P000000,65,60+,80-100k,active,2021-06-16,401k,government,14297.8,conservative,0.962,High
+P000003,65,60+,100k+,active,2017-12-05,401k,government,62554.31,moderate,0.9629,High
+P000006,55,50-59,100k+,active,2013-02-28,403b,government,37113.79,conservative,0.0063,Low
+P000011,38,30-39,80-100k,active,2023-11-09,403b,government,11383.48,moderate,0.0033,Low
+P000020,49,40-49,80-100k,active,2014-12-30,IRA,healthcare,84140.09,aggressive,0.0008,Low
+P000022,24,Under 30,20-40k,active,2022-12-26,403b,government,31303.37,moderate,0.528,Medium
+P000026,53,50-59,80-100k,active,2015-06-01,403b,healthcare,64490.32,conservative,0.0023,Low
+P000030,50,50-59,80-100k,active,2020-01-06,401k,government,11804.87,conservative,0.0217,Low
+P000054,46,40-49,100k+,active,2018-03-16,IRA,education,58161.84,conservative,0.0187,Low
+P000056,35,30-39,80-100k,active,2022-04-08,403b,government,26657.18,conservative,0.0041,Low
+P000057,23,Under 30,40-60k,active,2017-05-01,401k,government,24848.09,moderate,0.9382,High
+P000065,46,40-49,100k+,active,2012-05-18,IRA,healthcare,104225.66,moderate,0.0026,Low
+P000068,51,50-59,60-80k,active,2016-07-20,403b,government,68798.95,conservative,0.0009,Low
+P000072,45,40-49,80-100k,active,2024-01-04,401k,research,8499.62,moderate,0.9948,High
+P000080,57,50-59,80-100k,active,2019-01-22,403b,government,29096.11,moderate,0.535,Medium
+P000087,60,60+,60-80k,active,2015-11-28,IRA,education,17154.95,conservative,0.0495,Low
+P000089,67,60+,60-80k,active,2021-08-31,403b,government,26261.31,conservative,0.928,High
+P000091,22,Under 30,40-60k,active,2021-03-10,403b,research,10710.58,moderate,0.7925,High
+P000095,62,60+,100k+,active,2019-07-26,401k,government,8234.82,conservative,0.9877,High
+P000101,29,Under 30,20-40k,active,2023-12-13,401k,education,15117.49,aggressive,0.2357,Low
+P000117,44,40-49,80-100k,active,2015-12-14,IRA,education,71687.89,moderate,0.0046,Low
+P000129,43,40-49,60-80k,active,2023-06-28,403b,government,24217.2,moderate,0.0017,Low
+P000151,26,Under 30,40-60k,active,2013-11-25,IRA,education,76552.52,aggressive,0.9776,High
+P000154,42,40-49,60-80k,active,2016-12-28,IRA,education,53322.13,conservative,0.0049,Low
+P000155,46,40-49,80-100k,active,2022-01-04,IRA,healthcare,17791.71,moderate,0.0032,Low
+P000163,59,50-59,80-100k,active,2016-02-02,IRA,education,55555.32,conservative,0.0046,Low
+P000167,47,40-49,80-100k,active,2018-06-30,401k,education,60076.85,aggressive,0.0016,Low
+P000173,61,60+,80-100k,active,2017-07-06,IRA,education,22531.43,moderate,0.7919,High
+P000178,42,40-49,40-60k,active,2016-05-20,401k,government,25946.29,moderate,0.9494,High
+P000179,41,40-49,80-100k,active,2014-10-17,401k,education,54149.29,conservative,0.0031,Low
+P000181,40,40-49,40-60k,active,2015-08-25,403b,research,60623.65,conservative,0.9886,High
+P000186,44,40-49,40-60k,active,2024-10-11,401k,education,18588.38,moderate,0.9752,High
+P000193,26,Under 30,20-40k,active,2015-02-01,IRA,research,52807.06,aggressive,0.4682,Medium
+P000195,65,60+,100k+,active,2015-02-18,IRA,education,26103.53,conservative,0.6583,Medium
+P000199,55,50-59,80-100k,active,2014-07-12,IRA,education,95929.91,conservative,0.0033,Low
+P000203,31,30-39,80-100k,active,2020-04-01,IRA,research,47807.12,aggressive,0.0021,Low
+P000204,23,Under 30,40-60k,active,2016-07-12,IRA,education,29771.62,aggressive,0.3865,Medium
+P000207,54,50-59,60-80k,active,2020-01-15,IRA,education,28963.75,aggressive,0.0024,Low
+P000211,56,50-59,60-80k,active,2013-05-10,401k,government,102531.46,moderate,0.0182,Low
+P000217,53,50-59,60-80k,active,2023-10-31,IRA,healthcare,18492.41,conservative,0.0042,Low
+P000221,35,30-39,60-80k,active,2021-09-09,403b,research,38154.03,moderate,0.0032,Low
+P000224,39,30-39,60-80k,active,2013-09-02,403b,government,56634.73,moderate,0.0067,Low
+P000236,27,Under 30,40-60k,active,2020-01-04,IRA,government,39564.64,aggressive,0.772,High
+P000239,59,50-59,80-100k,active,2022-06-26,IRA,research,18097.88,conservative,0.0027,Low
+P000243,29,Under 30,20-40k,active,2014-01-19,403b,government,49556.46,moderate,0.9555,High
+P000244,34,30-39,40-60k,active,2022-10-01,401k,education,23409.45,moderate,0.9315,High
+P000247,37,30-39,40-60k,active,2016-01-22,403b,government,65136.88,conservative,0.9665,High
+P000249,48,40-49,60-80k,active,2018-03-02,403b,research,35369.86,conservative,0.0281,Low
+P000253,62,60+,60-80k,active,2019-04-11,403b,research,25490.74,conservative,0.7253,High
+P000261,53,50-59,60-80k,active,2016-09-23,403b,government,25871.76,moderate,0.0025,Low
+P000262,67,60+,100k+,active,2015-09-27,IRA,government,73233.22,conservative,0.6198,Medium
+P000263,60,60+,100k+,active,2015-10-11,401k,research,70046.88,moderate,0.0011,Low
+P000270,36,30-39,80-100k,active,2022-01-19,IRA,education,21927.38,moderate,0.0003,Low
+P000271,50,50-59,60-80k,active,2022-04-20,IRA,education,12522.32,moderate,0.1072,Low
+P000273,65,60+,80-100k,active,2019-10-17,403b,government,43842.31,conservative,0.5339,Medium
+P000280,23,Under 30,40-60k,active,2017-02-16,403b,research,29114.84,moderate,0.867,High
+P000289,57,50-59,100k+,active,2019-08-26,401k,government,16970.35,moderate,0.0049,Low
+P000300,59,50-59,80-100k,active,2016-07-27,401k,healthcare,22814.25,conservative,0.0514,Low
+P000310,35,30-39,60-80k,active,2022-04-11,IRA,government,11804.37,conservative,0.02,Low
+P000316,42,40-49,80-100k,active,2024-07-29,403b,healthcare,34934.6,aggressive,0.0014,Low
+P000317,26,Under 30,20-40k,active,2020-10-08,IRA,education,33973.79,moderate,0.9651,High
+P000318,31,30-39,60-80k,active,2015-05-21,401k,education,68768.63,aggressive,0.0028,Low
+P000322,27,Under 30,40-60k,active,2023-05-10,403b,government,5983.4,aggressive,0.99,High
+P000334,64,60+,100k+,active,2022-03-06,403b,government,16245.19,moderate,0.9324,High
+P000341,66,60+,60-80k,active,2016-11-18,IRA,government,56148.34,conservative,0.9102,High
+P000345,40,40-49,60-80k,active,2016-08-08,401k,government,60940.87,conservative,0.0038,Low
+P000348,53,50-59,60-80k,active,2020-09-10,403b,government,24427.27,moderate,0.0197,Low
+P000349,56,50-59,80-100k,active,2012-12-29,IRA,healthcare,91279.96,conservative,0.0018,Low
+P000353,60,60+,80-100k,active,2022-12-28,403b,government,10291.84,moderate,0.1155,Low
+P000355,24,Under 30,20-40k,active,2016-07-18,403b,healthcare,46553.71,moderate,0.9931,High
+P000356,23,Under 30,20-40k,active,2017-05-01,IRA,education,76477.53,aggressive,0.1906,Low
+P000364,33,30-39,80-100k,active,2020-10-03,IRA,government,38233.76,aggressive,0.0013,Low
+P000370,27,Under 30,40-60k,active,2016-05-02,IRA,government,62182.19,aggressive,0.3568,Medium
+P000372,31,30-39,40-60k,active,2019-06-29,IRA,education,43516.09,moderate,0.9455,High
+P000376,66,60+,80-100k,active,2013-05-13,IRA,research,29071.28,moderate,0.986,High
+P000378,23,Under 30,20-40k,active,2017-07-04,401k,government,20237.54,moderate,0.6669,Medium
+P000388,32,30-39,40-60k,active,2018-06-24,IRA,education,64128.24,moderate,0.9726,High
+P000391,34,30-39,80-100k,active,2017-08-11,IRA,government,27761.59,aggressive,0.0013,Low
+P000398,36,30-39,40-60k,active,2017-12-15,403b,government,46230.32,moderate,0.9987,High
+P000403,31,30-39,40-60k,active,2018-11-30,403b,government,51349.7,moderate,0.8823,High
+P000408,67,60+,80-100k,active,2019-01-05,IRA,healthcare,41589.53,moderate,0.9428,High
+P000411,46,40-49,80-100k,active,2017-11-10,403b,government,67275.84,aggressive,0.0009,Low
+P000422,40,40-49,40-60k,active,2021-11-06,IRA,education,12352.86,moderate,0.6158,Medium
+P000423,41,40-49,80-100k,active,2019-08-24,403b,government,12953.28,aggressive,0.0124,Low
+P000426,25,Under 30,40-60k,active,2015-11-30,403b,government,89625.09,aggressive,0.7409,High
+P000427,25,Under 30,40-60k,active,2014-02-01,401k,government,85342.63,moderate,0.9624,High
+P000433,54,50-59,80-100k,active,2018-03-23,401k,healthcare,45511.55,moderate,0.003,Low
+P000436,24,Under 30,20-40k,active,2014-10-22,403b,healthcare,72747.96,moderate,0.5216,Medium
+P000440,60,60+,80-100k,active,2016-10-09,403b,healthcare,81454.16,conservative,0.0016,Low
+P000450,44,40-49,40-60k,active,2020-02-16,401k,government,24212.7,moderate,0.9718,High
+P000451,46,40-49,100k+,active,2012-08-30,IRA,government,80708.23,moderate,0.0041,Low
+P000452,25,Under 30,20-40k,active,2022-06-24,IRA,government,25123.13,aggressive,0.9472,High
+P000455,27,Under 30,20-40k,active,2017-08-26,403b,government,52012.03,aggressive,0.9926,High
+P000464,26,Under 30,20-40k,active,2012-11-15,401k,education,87441.65,aggressive,0.9754,High
+P000473,55,50-59,100k+,active,2021-05-31,403b,government,43965.47,conservative,0.0011,Low
+P000475,56,50-59,100k+,active,2015-03-20,401k,government,45336.03,conservative,0.008,Low
+P000476,27,Under 30,40-60k,active,2016-09-27,403b,government,70655.59,aggressive,0.9685,High
+P000478,42,40-49,40-60k,active,2014-06-09,IRA,education,72299.02,moderate,0.6739,High
+P000481,32,30-39,80-100k,active,2016-12-17,401k,research,25234.6,aggressive,0.0013,Low
+P000503,67,60+,80-100k,active,2023-06-27,401k,education,13129.16,conservative,0.9621,High
+P000511,59,50-59,60-80k,active,2019-03-10,IRA,education,25114.58,conservative,0.0103,Low
+P000528,36,30-39,80-100k,active,2021-07-17,403b,healthcare,25758.41,moderate,0.0036,Low
+P000543,39,30-39,40-60k,active,2018-04-24,401k,research,45805.89,moderate,0.971,High
+P000547,42,40-49,60-80k,active,2016-09-28,IRA,education,22003.2,conservative,0.0234,Low
+P000559,25,Under 30,40-60k,active,2022-06-16,IRA,government,20872.27,aggressive,0.9466,High
+P000570,51,50-59,60-80k,active,2019-05-31,IRA,education,56155.87,moderate,0.0037,Low
+P000571,35,30-39,60-80k,active,2024-05-31,403b,research,1905.07,moderate,0.9936,High
+P000573,63,60+,100k+,active,2012-06-25,403b,government,105992.41,moderate,0.9337,High
+P000587,34,30-39,40-60k,active,2022-05-21,IRA,education,25977.09,aggressive,0.9815,High
+P000599,45,40-49,60-80k,active,2014-05-30,IRA,education,83558.04,conservative,0.0126,Low
+P000601,45,40-49,80-100k,active,2012-03-26,403b,healthcare,88626.43,moderate,0.0019,Low
+P000612,38,30-39,40-60k,active,2015-12-22,IRA,education,54345.22,moderate,0.9608,High
+P000613,66,60+,100k+,active,2023-09-01,401k,healthcare,14303.72,conservative,0.9086,High
+P000626,65,60+,100k+,active,2022-07-06,401k,government,26991.57,conservative,0.9384,High
+P000627,64,60+,100k+,active,2024-04-04,401k,education,12503.51,moderate,0.5538,Medium
+P000631,64,60+,80-100k,active,2018-11-09,401k,education,45012.47,conservative,0.6544,Medium
+P000633,65,60+,60-80k,active,2020-05-03,403b,government,33183.61,conservative,0.8622,High
+P000643,47,40-49,80-100k,active,2012-03-15,IRA,education,79790.67,moderate,0.0037,Low
+P000649,44,40-49,40-60k,active,2016-01-09,403b,government,78812.73,moderate,0.4702,Medium
+P000669,61,60+,80-100k,active,2018-05-24,403b,government,22231.9,conservative,0.9658,High
+P000674,37,30-39,80-100k,active,2016-07-17,403b,government,22374.07,moderate,0.0364,Low
+P000675,29,Under 30,20-40k,active,2024-08-14,403b,government,9623.1,moderate,0.9596,High
+P000677,26,Under 30,40-60k,active,2022-07-01,403b,government,20859.28,moderate,0.2598,Low
+P000680,36,30-39,40-60k,active,2013-02-15,401k,research,40596.86,aggressive,0.9727,High
+P000687,65,60+,80-100k,active,2012-08-11,403b,government,54359.17,conservative,0.7454,High
+P000694,22,Under 30,40-60k,active,2015-05-15,403b,healthcare,25794.55,moderate,0.9654,High
+P000695,59,50-59,80-100k,active,2017-07-10,401k,government,63452.49,conservative,0.0031,Low
+P000696,56,50-59,100k+,active,2020-01-21,401k,healthcare,50274.73,moderate,0.0017,Low
+P000713,31,30-39,80-100k,active,2019-04-07,401k,healthcare,25106.84,moderate,0.0031,Low
+P000714,41,40-49,80-100k,active,2022-09-24,IRA,research,21211.23,moderate,0.002,Low
+P000719,43,40-49,80-100k,active,2018-02-27,401k,government,28645.15,conservative,0.0018,Low
+P000720,33,30-39,60-80k,active,2016-11-14,403b,government,82483.49,moderate,0.1555,Low
+P000721,44,40-49,80-100k,active,2017-07-14,403b,government,61804.0,moderate,0.013,Low
+P000723,65,60+,60-80k,active,2016-06-20,401k,government,52442.63,conservative,0.796,High
+P000724,64,60+,60-80k,active,2023-07-25,401k,government,20714.6,conservative,0.9506,High
+P000726,40,40-49,80-100k,active,2014-01-09,IRA,education,92448.08,conservative,0.0035,Low
+P000727,30,30-39,60-80k,active,2015-09-23,IRA,education,80689.19,moderate,0.0101,Low
+P000732,60,60+,100k+,active,2022-09-06,IRA,education,26760.07,moderate,0.0047,Low
+P000746,66,60+,100k+,active,2019-11-08,401k,government,39061.14,conservative,0.9402,High
+P000750,33,30-39,60-80k,active,2020-04-04,403b,government,14987.65,aggressive,0.0143,Low
+P000756,53,50-59,80-100k,active,2013-04-15,IRA,education,86226.76,moderate,0.002,Low
+P000757,28,Under 30,40-60k,active,2016-08-02,403b,healthcare,62888.62,aggressive,0.9601,High
+P000758,45,40-49,100k+,active,2021-03-12,IRA,government,34960.86,moderate,0.0075,Low
+P000761,27,Under 30,20-40k,unknown,2019-03-03,IRA,healthcare,33421.07,aggressive,0.9473,High
+P000762,61,60+,100k+,active,2013-07-03,IRA,education,74163.3,conservative,0.9458,High
+P000794,29,Under 30,20-40k,active,2022-07-27,401k,government,30841.23,aggressive,0.6493,Medium
+P000815,41,40-49,80-100k,active,2017-12-14,IRA,government,61218.81,aggressive,0.0016,Low
+P000819,39,30-39,80-100k,active,2022-06-06,401k,government,11380.71,conservative,0.0043,Low
+P000825,53,50-59,80-100k,active,2019-12-25,401k,education,51505.85,aggressive,0.0013,Low
+P000826,29,Under 30,20-40k,active,2020-04-19,401k,education,20718.61,aggressive,0.9725,High
+P000827,63,60+,100k+,active,2022-07-06,401k,government,13065.85,conservative,0.9588,High
+P000830,66,60+,80-100k,active,2024-05-27,401k,government,17597.1,moderate,0.9396,High
+P000840,30,30-39,60-80k,active,2021-05-09,401k,government,25714.79,aggressive,0.0699,Low
+P000845,51,50-59,80-100k,active,2014-01-21,401k,government,34942.94,moderate,0.3656,Medium
+P000848,27,Under 30,20-40k,active,2017-08-11,IRA,education,41943.28,aggressive,0.9465,High
+P000851,29,Under 30,40-60k,active,2013-02-27,403b,research,46922.99,moderate,0.4102,Medium
+P000855,60,60+,100k+,active,2014-07-04,403b,government,85640.76,conservative,0.004,Low
+P000858,63,60+,100k+,active,2012-08-09,IRA,education,87800.27,moderate,0.9753,High
+P000860,38,30-39,60-80k,active,2024-06-22,403b,healthcare,3321.65,moderate,0.9878,High
+P000873,29,Under 30,40-60k,active,2014-05-17,403b,research,77903.05,moderate,0.7906,High
+P000885,44,40-49,60-80k,active,2015-10-12,IRA,government,99788.43,aggressive,0.0065,Low
+P000886,30,30-39,40-60k,active,2019-12-17,403b,government,44221.33,moderate,0.9938,High
+P000887,44,40-49,80-100k,active,2013-08-19,403b,government,25216.2,conservative,0.0026,Low
+P000894,34,30-39,60-80k,active,2018-07-19,401k,healthcare,45545.01,aggressive,0.0047,Low
+P000895,67,60+,60-80k,active,2012-02-21,IRA,education,44113.67,conservative,0.4077,Medium
+P000898,33,30-39,40-60k,active,2022-05-24,IRA,healthcare,25836.34,aggressive,0.9858,High
+P000902,23,Under 30,20-40k,active,2016-10-22,IRA,education,48773.8,aggressive,0.968,High
+P000903,51,50-59,80-100k,active,2024-10-21,IRA,education,19371.6,moderate,0.006,Low
+P000909,51,50-59,80-100k,active,2021-09-09,401k,government,6195.42,conservative,0.9462,High
+P000910,52,50-59,80-100k,active,2024-02-21,403b,government,12894.47,aggressive,0.0072,Low
+P000915,49,40-49,60-80k,active,2021-10-30,401k,government,16997.07,moderate,0.1253,Low
+P000919,58,50-59,60-80k,active,2021-06-14,401k,research,40510.01,conservative,0.0018,Low
+P000925,67,60+,100k+,active,2017-01-02,403b,government,38500.37,conservative,0.9138,High
+P000928,41,40-49,40-60k,active,2024-05-24,403b,government,8724.07,moderate,0.9382,High
+P000929,26,Under 30,40-60k,active,2017-07-06,IRA,research,30833.2,moderate,0.291,Low
+P000930,27,Under 30,20-40k,active,2018-03-28,IRA,research,35500.23,moderate,0.9081,High
+P000932,65,60+,80-100k,active,2023-04-05,401k,education,706.12,conservative,0.9402,High
+P000934,49,40-49,60-80k,active,2013-06-27,401k,education,66413.19,aggressive,0.0298,Low
+P000938,50,50-59,100k+,active,2017-11-16,IRA,government,65167.19,moderate,0.0053,Low
+P000942,59,50-59,60-80k,active,2024-06-17,401k,research,22967.06,conservative,0.003,Low
+P000956,35,30-39,40-60k,active,2018-05-29,IRA,education,66395.27,moderate,0.99,High
+P000957,37,30-39,60-80k,active,2020-01-27,401k,healthcare,29242.31,moderate,0.0055,Low
+P000962,25,Under 30,40-60k,active,2022-06-06,IRA,education,26341.31,moderate,0.9641,High
+P000974,23,Under 30,20-40k,active,2014-02-04,IRA,healthcare,95544.03,moderate,0.282,Low
+P000984,41,40-49,60-80k,active,2013-03-27,403b,research,80976.63,aggressive,0.0031,Low
+P000991,26,Under 30,20-40k,active,2020-12-15,IRA,education,35332.39,moderate,0.9331,High
+P000993,48,40-49,80-100k,active,2013-05-30,IRA,government,84234.85,conservative,0.0046,Low
+P001005,56,50-59,100k+,active,2012-07-01,401k,education,42721.62,moderate,0.0017,Low
+P001009,65,60+,100k+,active,2016-04-11,IRA,education,40163.81,conservative,0.8212,High
+P001016,54,50-59,60-80k,active,2014-09-13,401k,research,42238.25,conservative,0.0024,Low
+P001025,38,30-39,60-80k,active,2024-03-08,403b,government,9281.9,moderate,0.9884,High
+P001028,67,60+,60-80k,active,2012-04-15,403b,government,37876.06,conservative,0.736,High
+P001029,63,60+,80-100k,active,2021-09-04,IRA,education,26916.08,conservative,0.8981,High
+P001031,61,60+,80-100k,active,2019-11-06,IRA,research,27072.85,moderate,0.9621,High
+P001037,56,50-59,80-100k,active,2016-12-09,401k,government,27960.58,conservative,0.0013,Low
+P001041,46,40-49,80-100k,active,2012-04-18,401k,government,107658.75,aggressive,0.0028,Low
+P001042,67,60+,80-100k,active,2018-06-01,403b,government,53695.31,conservative,0.9195,High
+P001043,49,40-49,60-80k,active,2021-09-02,403b,government,19556.18,conservative,0.0073,Low
+P001050,56,50-59,100k+,active,2015-05-03,401k,research,37412.74,moderate,0.0122,Low
+P001058,35,30-39,60-80k,active,2012-08-22,403b,government,80519.15,moderate,0.0011,Low
+P001066,22,Under 30,20-40k,active,2023-07-11,401k,government,6467.33,aggressive,0.9949,High
+P001068,62,60+,60-80k,leave,2015-04-26,403b,government,71764.29,conservative,0.9115,High
+P001069,55,50-59,60-80k,active,2016-12-05,401k,government,19729.86,conservative,0.0043,Low
+P001076,29,Under 30,20-40k,active,2024-04-08,IRA,healthcare,13935.22,moderate,0.9028,High
+P001079,22,Under 30,40-60k,leave,2019-01-06,403b,healthcare,16549.74,aggressive,0.2983,Low
+P001084,47,40-49,60-80k,active,2016-12-31,IRA,education,52097.04,aggressive,0.0032,Low
+P001095,44,40-49,40-60k,active,2018-03-11,IRA,healthcare,32535.09,moderate,0.9569,High
+P001096,24,Under 30,40-60k,active,2019-03-27,IRA,government,25395.66,aggressive,0.2997,Low
+P001103,32,30-39,80-100k,active,2019-02-13,403b,healthcare,48085.47,moderate,0.0041,Low
+P001104,62,60+,80-100k,active,2012-07-16,IRA,government,45432.37,moderate,0.5001,Medium
+P001109,66,60+,80-100k,active,2020-09-04,IRA,education,36476.42,conservative,0.6083,Medium
+P001111,48,40-49,100k+,active,2022-03-14,IRA,research,19075.77,moderate,0.0039,Low
+P001119,41,40-49,80-100k,active,2016-09-07,IRA,education,27574.8,moderate,0.0059,Low
+P001122,57,50-59,60-80k,active,2019-07-25,401k,healthcare,28754.47,moderate,0.0016,Low
+P001124,61,60+,100k+,active,2020-09-21,403b,government,33773.02,moderate,0.594,Medium
+P001135,34,30-39,60-80k,active,2022-07-23,IRA,education,18630.48,aggressive,0.0038,Low
+P001138,30,30-39,40-60k,active,2017-11-24,IRA,education,35182.41,aggressive,0.1392,Low
+P001148,53,50-59,80-100k,active,2014-05-06,401k,research,45561.42,moderate,0.0026,Low
+P001152,67,60+,80-100k,active,2019-01-30,IRA,education,33935.77,conservative,0.8625,High
+P001153,44,40-49,80-100k,active,2023-09-26,IRA,education,24304.22,aggressive,0.0059,Low
+P001155,40,40-49,80-100k,active,2022-04-26,IRA,government,32312.47,conservative,0.0044,Low
+P001167,51,50-59,100k+,active,2013-03-13,IRA,education,46538.12,aggressive,0.0117,Low
+P001169,33,30-39,80-100k,active,2014-03-24,IRA,education,29027.88,moderate,0.0033,Low
+P001171,66,60+,100k+,active,2018-04-25,403b,healthcare,19589.68,conservative,0.6831,High
+P001172,25,Under 30,20-40k,active,2021-08-18,401k,education,12073.38,moderate,0.1866,Low
+P001176,57,50-59,80-100k,active,2013-02-15,IRA,education,56829.82,conservative,0.0063,Low
+P001177,30,30-39,80-100k,active,2023-05-12,403b,government,13039.58,aggressive,0.0213,Low
+P001180,55,50-59,80-100k,active,2017-04-12,401k,government,26453.58,moderate,0.0049,Low
+P001187,43,40-49,80-100k,active,2016-07-15,IRA,research,46446.24,conservative,0.0031,Low
+P001189,36,30-39,80-100k,active,2018-11-28,401k,healthcare,22918.77,aggressive,0.0011,Low
+P001192,66,60+,60-80k,active,2014-06-08,403b,government,100970.14,conservative,0.8373,High
+P001195,42,40-49,80-100k,active,2021-08-06,401k,government,40192.34,moderate,0.0316,Low
+P001197,61,60+,100k+,active,2018-12-02,IRA,research,34983.13,conservative,0.932,High
+P001201,42,40-49,60-80k,leave,2013-08-30,IRA,education,37258.23,moderate,0.0501,Low
+P001204,55,50-59,80-100k,active,2013-10-31,403b,healthcare,29026.05,conservative,0.0048,Low
+P001209,38,30-39,40-60k,active,2012-07-16,IRA,research,42183.4,moderate,0.5789,Medium
+P001210,25,Under 30,20-40k,active,2017-04-30,IRA,research,48749.59,aggressive,0.3729,Medium
+P001211,26,Under 30,40-60k,active,2019-07-23,401k,government,16450.08,aggressive,0.9784,High
+P001212,51,50-59,100k+,active,2023-12-27,IRA,government,13217.86,conservative,0.1787,Low
+P001216,43,40-49,80-100k,active,2019-09-19,401k,government,29743.45,moderate,0.002,Low
+P001230,25,Under 30,20-40k,active,2016-02-21,403b,healthcare,33009.43,aggressive,0.8692,High
+P001233,24,Under 30,20-40k,active,2018-06-08,IRA,education,43023.29,aggressive,0.4388,Medium
+P001235,67,60+,60-80k,active,2022-08-12,IRA,education,23133.58,conservative,0.88,High
+P001237,23,Under 30,40-60k,active,2013-03-31,IRA,education,57687.89,aggressive,0.9667,High
+P001239,41,40-49,80-100k,active,2014-11-01,403b,research,71437.77,aggressive,0.0034,Low
+P001243,63,60+,80-100k,active,2018-11-17,403b,research,41544.65,conservative,0.9586,High
+P001248,54,50-59,100k+,active,2014-05-10,401k,government,58852.33,moderate,0.0013,Low
+P001251,59,50-59,80-100k,active,2024-06-25,403b,research,15437.63,moderate,0.0188,Low
+P001254,48,40-49,80-100k,active,2018-12-21,403b,healthcare,34481.38,moderate,0.0008,Low
+P001255,26,Under 30,40-60k,active,2012-06-04,403b,government,78520.55,aggressive,0.9745,High
+P001267,37,30-39,40-60k,active,2021-06-03,401k,healthcare,27464.92,aggressive,0.3053,Low
+P001276,54,50-59,80-100k,active,2015-11-02,401k,government,86966.65,conservative,0.0026,Low
+P001278,28,Under 30,20-40k,active,2022-01-04,IRA,research,7576.37,aggressive,0.9269,High
+P001279,23,Under 30,40-60k,active,2017-11-07,IRA,education,42753.86,moderate,0.8045,High
+P001280,63,60+,80-100k,active,2022-05-02,403b,healthcare,25028.42,conservative,0.8163,High
+P001282,33,30-39,60-80k,active,2022-09-22,401k,research,23472.95,moderate,0.0018,Low
+P001287,38,30-39,60-80k,active,2021-05-20,401k,healthcare,12618.66,moderate,0.0654,Low
+P001288,47,40-49,100k+,active,2013-05-26,403b,research,52269.03,conservative,0.0027,Low
+P001291,58,50-59,80-100k,active,2024-06-12,IRA,healthcare,5130.26,moderate,0.9669,High
+P001300,54,50-59,80-100k,active,2013-11-27,401k,research,41302.98,moderate,0.0163,Low
+P001304,64,60+,100k+,active,2023-12-09,IRA,education,18556.04,conservative,0.8159,High
+P001307,39,30-39,80-100k,active,2013-12-06,IRA,research,44890.81,moderate,0.0041,Low
+P001314,47,40-49,100k+,active,2012-08-28,401k,government,86610.69,moderate,0.0011,Low
+P001326,63,60+,80-100k,active,2018-03-11,401k,government,27253.06,conservative,0.0818,Low
+P001330,64,60+,60-80k,active,2013-08-31,403b,government,85769.0,conservative,0.1414,Low
+P001339,24,Under 30,40-60k,active,2017-08-04,401k,government,15026.99,aggressive,0.0742,Low
+P001350,57,50-59,100k+,active,2020-08-24,401k,education,35966.04,conservative,0.1775,Low
+P001354,60,60+,80-100k,leave,2014-11-10,IRA,education,64139.78,moderate,0.0208,Low
+P001365,65,60+,60-80k,active,2023-02-25,401k,government,22074.44,conservative,0.2132,Low
+P001368,39,30-39,60-80k,active,2012-04-20,403b,government,43686.41,aggressive,0.0032,Low
+P001372,60,60+,80-100k,active,2018-01-17,IRA,healthcare,50002.48,moderate,0.0019,Low
+P001376,47,40-49,80-100k,active,2023-09-17,403b,government,14151.33,moderate,0.004,Low
+P001378,56,50-59,80-100k,active,2014-06-16,403b,government,67135.74,moderate,0.0019,Low
+P001382,58,50-59,100k+,active,2021-08-01,403b,research,21378.73,conservative,0.0127,Low
+P001387,29,Under 30,40-60k,active,2022-06-03,IRA,education,13402.07,moderate,0.0703,Low
+P001394,35,30-39,60-80k,active,2020-03-03,IRA,research,49536.99,moderate,0.0037,Low
+P001398,26,Under 30,20-40k,active,2021-05-31,401k,government,23858.86,moderate,0.0883,Low
+P001400,38,30-39,40-60k,active,2017-10-20,IRA,research,65275.91,conservative,0.0457,Low
+P001408,50,50-59,80-100k,active,2014-05-04,401k,education,87982.18,moderate,0.0046,Low
+P001419,46,40-49,60-80k,active,2016-05-30,401k,education,47800.62,moderate,0.0049,Low
+P001427,54,50-59,80-100k,active,2023-07-14,401k,education,21866.94,aggressive,0.0013,Low
+P001429,36,30-39,60-80k,active,2014-11-20,IRA,research,28837.95,moderate,0.0022,Low
+P001433,38,30-39,60-80k,active,2016-01-29,403b,government,42275.31,conservative,0.0265,Low
+P001435,31,30-39,60-80k,active,2014-05-26,IRA,government,60508.6,moderate,0.0116,Low
+P001438,57,50-59,80-100k,active,2015-01-04,401k,education,22056.02,conservative,0.0038,Low
+P001440,56,50-59,80-100k,active,2017-01-03,IRA,education,51633.5,conservative,0.0044,Low
+P001442,50,50-59,60-80k,active,2024-05-27,IRA,healthcare,24652.06,moderate,0.0077,Low
+P001456,47,40-49,80-100k,active,2013-12-24,401k,government,25617.98,conservative,0.0039,Low
+P001457,36,30-39,60-80k,active,2012-02-11,IRA,healthcare,84343.46,moderate,0.0045,Low
+P001459,56,50-59,60-80k,active,2024-04-23,403b,government,10845.35,conservative,0.0156,Low
+P001460,39,30-39,80-100k,active,2014-09-21,401k,research,72545.99,aggressive,0.0013,Low
+P001466,28,Under 30,20-40k,active,2022-06-29,IRA,research,12980.88,moderate,0.0626,Low
+P001469,31,30-39,40-60k,active,2012-04-24,401k,government,44464.76,moderate,0.0259,Low
+P001476,57,50-59,60-80k,active,2017-02-28,IRA,healthcare,64251.75,conservative,0.1174,Low
+P001478,30,30-39,80-100k,active,2024-10-31,403b,research,20748.2,aggressive,0.0113,Low
+P001482,25,Under 30,20-40k,active,2019-10-26,IRA,healthcare,43760.09,moderate,0.0406,Low
+P001483,34,30-39,80-100k,active,2014-11-23,IRA,healthcare,71647.75,aggressive,0.0014,Low
+P001484,59,50-59,100k+,active,2015-09-15,IRA,healthcare,38097.92,conservative,0.0081,Low
+P001486,23,Under 30,20-40k,active,2018-06-08,403b,government,29803.79,aggressive,0.0711,Low
+P001490,62,60+,80-100k,active,2022-09-28,IRA,education,17927.45,conservative,0.0597,Low
+P001502,45,40-49,60-80k,active,2017-10-20,403b,research,74179.19,moderate,0.015,Low
+P001504,45,40-49,80-100k,active,2014-09-12,401k,government,66855.63,conservative,0.0015,Low
+P001505,45,40-49,80-100k,active,2016-12-09,IRA,education,39414.68,moderate,0.0016,Low
+P001527,43,40-49,80-100k,active,2024-07-12,IRA,government,1627.19,conservative,0.9963,High
+P001535,22,Under 30,20-40k,active,2012-01-30,IRA,education,75406.95,aggressive,0.6013,Medium
+P001543,63,60+,80-100k,active,2020-04-07,IRA,government,40530.72,moderate,0.105,Low
+P001548,55,50-59,80-100k,active,2016-10-31,IRA,education,55944.47,conservative,0.0063,Low
+P001568,33,30-39,60-80k,active,2018-01-19,IRA,government,58900.79,aggressive,0.0072,Low
+P001569,24,Under 30,20-40k,active,2021-05-21,401k,education,21161.39,aggressive,0.2124,Low
+P001571,29,Under 30,40-60k,active,2024-04-26,401k,government,18381.52,aggressive,0.3978,Medium
+P001572,57,50-59,80-100k,active,2012-05-07,IRA,research,98536.54,moderate,0.0025,Low
+P001574,29,Under 30,20-40k,active,2014-09-10,IRA,research,45435.84,aggressive,0.3975,Medium
+P001575,48,40-49,100k+,active,2018-09-27,IRA,education,50549.86,moderate,0.0051,Low
+P001587,67,60+,80-100k,active,2015-11-21,IRA,research,65837.23,moderate,0.0605,Low
+P001588,32,30-39,80-100k,active,2020-03-15,401k,government,41371.91,aggressive,0.0109,Low
+P001591,37,30-39,80-100k,active,2013-10-07,IRA,education,96671.47,moderate,0.0011,Low
+P001594,26,Under 30,40-60k,active,2014-12-03,401k,healthcare,30916.23,moderate,0.0584,Low
+P001597,44,40-49,40-60k,active,2018-07-23,403b,research,20300.43,aggressive,0.2347,Low
+P001609,36,30-39,60-80k,active,2016-09-27,401k,healthcare,55518.54,conservative,0.0241,Low
+P001610,36,30-39,60-80k,active,2013-07-08,IRA,education,77981.78,conservative,0.0026,Low
+P001614,36,30-39,60-80k,active,2022-10-16,403b,research,21916.33,aggressive,0.0027,Low
+P001615,45,40-49,80-100k,active,2024-11-24,IRA,government,13336.33,conservative,0.0124,Low
+P001628,55,50-59,100k+,active,2014-01-31,403b,healthcare,61952.42,conservative,0.0025,Low
+P001632,30,30-39,40-60k,active,2019-05-30,403b,healthcare,46510.87,moderate,0.0312,Low
+P001635,49,40-49,100k+,active,2015-11-13,IRA,education,31397.14,moderate,0.0073,Low
+P001636,50,50-59,80-100k,active,2020-07-15,IRA,education,15758.94,moderate,0.0029,Low
+P001640,29,Under 30,40-60k,active,2023-06-04,IRA,healthcare,10841.02,aggressive,0.7435,High
+P001641,31,30-39,80-100k,active,2020-03-28,IRA,healthcare,12098.64,aggressive,0.2173,Low
+P001650,36,30-39,80-100k,active,2021-12-12,IRA,government,30367.71,conservative,0.0626,Low
+P001660,29,Under 30,40-60k,active,2023-09-29,403b,government,10217.15,aggressive,0.4604,Medium
+P001667,51,50-59,80-100k,active,2021-12-12,IRA,research,15414.32,moderate,0.004,Low
+P001673,41,40-49,80-100k,active,2015-09-20,401k,government,86156.31,conservative,0.0021,Low
+P001681,38,30-39,40-60k,active,2019-05-23,403b,research,40642.99,moderate,0.0493,Low
+P001682,40,40-49,40-60k,active,2013-09-11,401k,education,55989.44,aggressive,0.2277,Low
+P001684,52,50-59,100k+,active,2014-04-29,IRA,healthcare,65101.26,aggressive,0.0046,Low
+P001687,64,60+,80-100k,active,2014-04-13,IRA,research,56302.2,conservative,0.0685,Low
+P001689,57,50-59,60-80k,active,2013-02-14,IRA,education,73291.57,conservative,0.0044,Low
+P001692,53,50-59,80-100k,active,2022-10-19,IRA,education,17827.25,conservative,0.0047,Low
+P001699,44,40-49,60-80k,active,2023-09-10,IRA,government,22681.02,moderate,0.0108,Low
+P001700,56,50-59,80-100k,active,2012-01-27,IRA,education,45691.36,conservative,0.0063,Low
+P001704,59,50-59,80-100k,active,2020-12-19,403b,healthcare,30216.25,moderate,0.0016,Low
+P001705,52,50-59,60-80k,active,2013-06-30,IRA,government,31495.59,moderate,0.0017,Low
+P001715,63,60+,60-80k,active,2017-01-07,IRA,government,46637.54,conservative,0.0747,Low
+P001738,46,40-49,80-100k,active,2016-01-30,401k,research,30890.24,conservative,0.0029,Low
+P001743,26,Under 30,40-60k,active,2020-05-02,401k,government,29971.22,aggressive,0.0878,Low
+P001746,44,40-49,60-80k,active,2014-11-04,401k,government,78467.51,moderate,0.0007,Low
+P001750,27,Under 30,20-40k,active,2013-06-21,IRA,education,55127.46,moderate,0.0541,Low
+P001753,52,50-59,100k+,active,2015-07-21,401k,education,22197.58,moderate,0.0017,Low
+P001761,51,50-59,60-80k,active,2014-07-16,403b,research,85447.09,conservative,0.0054,Low
+P001765,53,50-59,100k+,active,2014-02-09,403b,government,66811.38,moderate,0.0009,Low
+P001766,32,30-39,80-100k,active,2017-05-07,401k,education,62095.46,moderate,0.0108,Low
+P001767,43,40-49,80-100k,active,2021-10-01,403b,healthcare,11894.84,moderate,0.0055,Low
+P001773,27,Under 30,20-40k,active,2021-03-14,401k,education,27631.88,moderate,0.2293,Low
+P001774,34,30-39,80-100k,active,2020-05-25,IRA,healthcare,39723.9,aggressive,0.3138,Low
+P001776,44,40-49,80-100k,active,2023-09-24,403b,government,12998.7,moderate,0.0016,Low
+P001778,28,Under 30,20-40k,active,2023-01-20,401k,education,16145.27,aggressive,0.6582,Medium
+P001779,57,50-59,80-100k,active,2018-07-21,IRA,healthcare,16584.3,conservative,0.0056,Low
+P001780,67,60+,100k+,active,2021-07-19,IRA,government,18531.54,conservative,0.0742,Low
+P001781,40,40-49,40-60k,active,2021-01-30,IRA,education,47724.02,moderate,0.0464,Low
+P001782,48,40-49,60-80k,active,2021-04-13,403b,healthcare,14753.88,conservative,0.0046,Low
+P001784,63,60+,80-100k,active,2017-01-03,401k,government,44868.04,conservative,0.047,Low
+P001788,38,30-39,80-100k,active,2020-04-07,IRA,education,13589.41,moderate,0.0009,Low
+P001792,35,30-39,60-80k,active,2014-10-30,IRA,education,29197.21,conservative,0.0034,Low
+P001793,64,60+,80-100k,active,2022-06-21,401k,government,14315.5,conservative,0.0425,Low
+P001799,25,Under 30,20-40k,active,2024-07-23,IRA,healthcare,2114.48,aggressive,1.0,High
+P001809,22,Under 30,20-40k,active,2023-02-27,403b,research,23310.7,aggressive,0.1634,Low
+P001812,57,50-59,60-80k,active,2017-07-26,401k,education,45977.71,conservative,0.0024,Low
+P001815,50,50-59,80-100k,active,2023-09-17,403b,government,17818.77,conservative,0.0054,Low
+P001823,64,60+,100k+,active,2023-05-24,IRA,education,21580.04,moderate,0.1044,Low
+P001829,46,40-49,80-100k,active,2015-03-30,401k,research,43146.57,conservative,0.0044,Low
+P001838,54,50-59,100k+,active,2013-07-18,IRA,government,92846.92,aggressive,0.0102,Low
+P001842,25,Under 30,20-40k,active,2013-03-27,IRA,government,59235.89,aggressive,0.1739,Low
+P001845,44,40-49,60-80k,active,2013-10-30,IRA,education,50251.57,conservative,0.0464,Low
+P001847,57,50-59,80-100k,active,2020-11-08,403b,healthcare,44499.72,moderate,0.0026,Low
+P001848,31,30-39,80-100k,active,2021-03-16,403b,government,28816.44,moderate,0.0098,Low
+P001850,31,30-39,80-100k,active,2020-05-19,401k,research,48578.21,aggressive,0.0015,Low
+P001851,64,60+,80-100k,active,2024-01-08,IRA,education,20437.21,moderate,0.125,Low
+P001852,49,40-49,100k+,active,2012-06-20,IRA,education,83269.48,conservative,0.0043,Low
+P001861,26,Under 30,20-40k,active,2012-06-21,401k,healthcare,86944.6,moderate,0.0654,Low
+P001872,37,30-39,60-80k,active,2017-05-16,403b,government,24514.8,moderate,0.0024,Low
+P001877,47,40-49,80-100k,active,2021-10-26,IRA,education,29219.95,moderate,0.004,Low
+P001891,54,50-59,100k+,active,2014-09-30,401k,government,82455.2,conservative,0.0015,Low
+P001897,52,50-59,80-100k,active,2023-12-28,403b,research,9310.54,aggressive,0.9454,High
+P001902,27,Under 30,20-40k,active,2019-09-22,IRA,education,46264.42,moderate,0.3836,Medium
+P001911,56,50-59,80-100k,active,2021-06-18,IRA,education,24122.81,conservative,0.0022,Low
+P001918,50,50-59,100k+,active,2023-07-24,401k,government,14951.19,moderate,0.0275,Low
+P001927,65,60+,80-100k,active,2017-04-21,IRA,research,59575.55,moderate,0.0737,Low
+P001933,65,60+,60-80k,active,2022-01-28,401k,education,13929.88,moderate,0.1242,Low
+P001934,50,50-59,80-100k,active,2016-07-14,403b,research,52620.23,moderate,0.0019,Low
+P001937,35,30-39,40-60k,active,2014-11-28,401k,government,89260.47,moderate,0.5762,Medium
+P001940,62,60+,80-100k,active,2024-03-21,403b,government,7252.11,conservative,0.9812,High
+P001944,56,50-59,100k+,active,2015-01-28,403b,government,50772.72,moderate,0.0005,Low
+P001951,50,50-59,100k+,active,2020-12-14,IRA,education,44899.64,moderate,0.169,Low
+P001965,23,Under 30,20-40k,active,2016-02-12,IRA,research,77257.66,aggressive,0.3054,Low
+P001969,29,Under 30,40-60k,active,2024-04-03,IRA,government,11799.42,aggressive,0.0819,Low
+P001988,56,50-59,80-100k,active,2016-08-02,403b,government,60778.26,moderate,0.0019,Low
+P001990,65,60+,80-100k,active,2022-09-08,IRA,education,14243.89,moderate,0.0492,Low
+P001998,60,60+,60-80k,active,2012-03-08,401k,research,50992.79,moderate,0.0139,Low
+P002007,50,50-59,80-100k,active,2017-05-05,IRA,healthcare,64536.27,aggressive,0.0052,Low
+P002009,61,60+,60-80k,active,2015-12-13,IRA,research,59197.22,conservative,0.0216,Low
+P002011,57,50-59,80-100k,active,2013-09-11,403b,healthcare,95715.52,conservative,0.0193,Low
+P002013,32,30-39,60-80k,active,2017-01-19,401k,government,73787.89,moderate,0.1516,Low
+P002027,51,50-59,60-80k,active,2023-10-14,IRA,research,0.0,conservative,0.9928,High
+P002029,54,50-59,100k+,active,2019-04-07,403b,research,35215.07,aggressive,0.0151,Low
+P002033,46,40-49,100k+,active,2020-07-22,401k,government,46100.85,conservative,0.0943,Low
+P002035,64,60+,80-100k,active,2022-11-04,IRA,education,42631.6,moderate,0.037,Low
+P002046,62,60+,80-100k,active,2012-01-15,401k,education,33068.31,conservative,0.021,Low
+P002055,54,50-59,60-80k,active,2021-01-26,403b,healthcare,30333.14,aggressive,0.0031,Low
+P002056,54,50-59,60-80k,active,2018-05-13,401k,government,45560.24,conservative,0.0037,Low
+P002063,24,Under 30,20-40k,leave,2019-10-07,401k,education,24369.59,aggressive,0.2367,Low
+P002064,31,30-39,60-80k,active,2022-09-11,IRA,research,18760.65,aggressive,0.1798,Low
+P002082,47,40-49,100k+,active,2022-11-06,IRA,education,19326.42,moderate,0.0155,Low
+P002086,26,Under 30,20-40k,active,2013-11-11,IRA,education,36755.49,moderate,0.0863,Low
+P002087,61,60+,80-100k,active,2017-08-29,403b,government,43255.18,conservative,0.0199,Low
+P002088,23,Under 30,20-40k,active,2018-11-17,403b,research,34665.71,moderate,0.0797,Low
+P002092,64,60+,60-80k,active,2021-03-24,IRA,healthcare,19153.4,conservative,0.1496,Low
+P002094,58,50-59,80-100k,active,2024-12-02,403b,government,1925.26,conservative,1.0,High
+P002095,29,Under 30,20-40k,active,2013-12-07,IRA,government,30528.07,aggressive,0.0915,Low
+P002115,24,Under 30,40-60k,active,2022-04-04,403b,government,8103.06,aggressive,0.9417,High
+P002122,54,50-59,80-100k,active,2015-10-05,403b,government,62645.33,moderate,0.0116,Low
+P002133,23,Under 30,40-60k,active,2018-02-25,IRA,government,33513.95,moderate,0.2199,Low
+P002134,24,Under 30,20-40k,active,2013-02-12,IRA,government,25843.26,aggressive,0.0903,Low
+P002139,23,Under 30,20-40k,active,2016-10-30,403b,government,36812.39,aggressive,0.2313,Low
+P002140,60,60+,100k+,active,2013-04-03,IRA,research,40543.89,moderate,0.0107,Low
+P002147,40,40-49,40-60k,active,2014-05-29,401k,government,49546.2,moderate,0.2252,Low
+P002150,63,60+,100k+,active,2020-08-23,403b,government,46523.28,moderate,0.0575,Low
+P002152,28,Under 30,20-40k,leave,2022-06-24,403b,government,30705.87,aggressive,0.2279,Low
+P002156,62,60+,100k+,active,2013-04-11,401k,research,30981.2,conservative,0.0138,Low
+P002161,44,40-49,60-80k,active,2024-11-19,IRA,government,15452.98,aggressive,0.0031,Low
+P002174,60,60+,80-100k,active,2016-09-10,403b,research,40877.5,conservative,0.0135,Low
+P002177,32,30-39,40-60k,active,2016-09-26,IRA,research,23610.76,moderate,0.0463,Low
+P002178,30,30-39,40-60k,active,2019-05-23,IRA,education,26357.27,aggressive,0.5175,Medium
+P002180,44,40-49,40-60k,active,2015-06-29,401k,education,64400.09,conservative,0.1296,Low
+P002185,47,40-49,80-100k,active,2022-09-26,IRA,government,19332.74,moderate,0.0046,Low
+P002186,36,30-39,40-60k,active,2022-06-22,IRA,research,41757.34,aggressive,0.0412,Low
+P002187,37,30-39,80-100k,active,2021-02-18,IRA,education,19671.44,moderate,0.0033,Low
+P002189,62,60+,60-80k,active,2024-06-17,IRA,education,19058.31,conservative,0.0752,Low
+P002193,60,60+,80-100k,active,2016-05-08,IRA,education,63096.56,conservative,0.0054,Low
+P002199,36,30-39,60-80k,active,2013-07-14,IRA,education,58557.48,conservative,0.0581,Low
+P002202,65,60+,60-80k,active,2014-05-26,IRA,education,51452.63,conservative,0.3283,Low
+P002208,40,40-49,60-80k,active,2012-06-21,IRA,education,106075.46,conservative,0.0037,Low
+P002216,43,40-49,80-100k,active,2024-10-20,IRA,research,7625.38,conservative,0.9988,High
+P002233,57,50-59,100k+,active,2021-07-21,401k,research,16716.23,conservative,0.0021,Low
+P002235,53,50-59,60-80k,active,2020-01-08,403b,research,32390.73,moderate,0.0031,Low
+P002236,53,50-59,80-100k,active,2014-12-29,IRA,government,58330.24,moderate,0.0041,Low
+P002245,22,Under 30,20-40k,active,2014-06-17,IRA,government,91642.47,aggressive,0.2626,Low
+P002252,27,Under 30,20-40k,active,2020-09-28,401k,research,33038.29,moderate,0.1733,Low
+P002256,54,50-59,80-100k,active,2012-10-09,403b,government,85383.94,moderate,0.0023,Low
+P002262,35,30-39,80-100k,active,2018-08-26,IRA,education,63201.98,aggressive,0.001,Low
+P002264,29,Under 30,20-40k,active,2016-08-22,IRA,research,38863.12,moderate,0.2718,Low
+P002270,35,30-39,40-60k,active,2021-03-15,401k,research,23096.22,conservative,0.0616,Low
+P002292,64,60+,60-80k,active,2023-05-04,401k,education,11624.03,moderate,0.1153,Low
+P002297,55,50-59,80-100k,active,2013-11-02,401k,government,29691.57,conservative,0.0024,Low
+P002298,29,Under 30,20-40k,active,2020-05-03,401k,research,22306.89,moderate,0.3553,Medium
+P002301,57,50-59,80-100k,active,2014-09-03,IRA,government,51335.22,conservative,0.0268,Low
+P002302,23,Under 30,20-40k,active,2015-08-07,401k,healthcare,63251.16,aggressive,0.423,Medium
+P002303,52,50-59,80-100k,active,2013-04-29,401k,government,66941.76,aggressive,0.0015,Low
+P002310,35,30-39,60-80k,active,2022-09-20,401k,education,28701.72,conservative,0.0056,Low
+P002315,67,60+,80-100k,active,2014-09-06,401k,education,33389.7,conservative,0.1601,Low
+P002316,26,Under 30,40-60k,active,2022-06-10,401k,government,24016.1,aggressive,0.0781,Low
+P002328,42,40-49,80-100k,active,2018-10-29,401k,government,46652.48,moderate,0.0022,Low
+P002330,62,60+,100k+,active,2017-09-21,401k,research,36304.82,moderate,0.0602,Low
+P002331,44,40-49,60-80k,active,2015-05-13,403b,research,26992.49,moderate,0.0757,Low
+P002343,64,60+,80-100k,active,2023-04-22,IRA,government,18047.18,conservative,0.0706,Low
+P002345,51,50-59,80-100k,active,2015-12-01,403b,government,32080.86,moderate,0.002,Low
+P002346,62,60+,80-100k,active,2022-01-18,IRA,education,28805.28,conservative,0.0852,Low
+P002347,42,40-49,80-100k,active,2015-02-11,401k,healthcare,88958.51,conservative,0.0039,Low
+P002349,26,Under 30,20-40k,active,2017-03-15,IRA,education,30577.83,aggressive,0.094,Low
+P002350,52,50-59,100k+,active,2017-07-21,403b,government,45390.95,conservative,0.0033,Low
+P002352,28,Under 30,40-60k,active,2018-07-31,IRA,education,47340.3,moderate,0.9629,High
+P002353,51,50-59,60-80k,active,2014-06-07,401k,government,46882.86,moderate,0.0035,Low
+P002354,65,60+,100k+,active,2012-10-02,IRA,research,94310.67,moderate,0.0968,Low
+P002360,45,40-49,80-100k,active,2018-07-16,401k,healthcare,47004.48,aggressive,0.0023,Low
+P002363,55,50-59,80-100k,active,2013-09-02,IRA,research,41860.18,moderate,0.0016,Low
+P002365,35,30-39,60-80k,active,2016-01-22,403b,government,33597.48,conservative,0.0026,Low
+P002368,61,60+,60-80k,active,2016-01-29,IRA,research,70965.7,conservative,0.1338,Low
+P002374,53,50-59,80-100k,active,2013-09-13,401k,education,36266.5,moderate,0.0025,Low
+P002375,65,60+,100k+,active,2015-11-25,401k,education,67127.71,conservative,0.0308,Low
+P002377,55,50-59,60-80k,active,2022-08-15,IRA,education,15068.07,conservative,0.0242,Low
+P002386,55,50-59,100k+,active,2019-10-07,IRA,research,43046.18,conservative,0.0064,Low
+P002393,47,40-49,60-80k,active,2015-06-30,401k,research,31619.89,conservative,0.0165,Low
+P002405,42,40-49,80-100k,active,2017-10-03,401k,research,45670.3,aggressive,0.0161,Low
+P002406,50,50-59,80-100k,active,2014-06-27,401k,government,51147.08,conservative,0.0021,Low
+P002424,58,50-59,80-100k,active,2024-09-04,IRA,education,18430.68,conservative,0.0065,Low
+P002432,28,Under 30,20-40k,active,2017-03-25,401k,research,20642.78,moderate,0.0971,Low
+P002433,36,30-39,40-60k,active,2013-01-27,IRA,research,36552.07,moderate,0.0339,Low
+P002434,47,40-49,100k+,active,2019-04-11,403b,research,39468.56,moderate,0.0014,Low
+P002443,47,40-49,80-100k,active,2013-08-13,IRA,healthcare,29662.29,moderate,0.0016,Low
+P002449,49,40-49,80-100k,active,2022-05-27,IRA,education,15118.37,aggressive,0.0006,Low
+P002458,40,40-49,60-80k,active,2021-01-31,403b,healthcare,48455.18,conservative,0.003,Low
+P002459,47,40-49,100k+,active,2023-05-14,403b,government,17547.38,conservative,0.0106,Low
+P002462,63,60+,100k+,active,2019-03-13,IRA,education,26791.17,moderate,0.0903,Low
+P002464,30,30-39,80-100k,active,2013-06-26,IRA,government,67596.86,aggressive,0.0011,Low
+P002472,62,60+,60-80k,active,2024-10-07,401k,government,8111.0,moderate,0.9943,High
+P002474,67,60+,100k+,active,2012-04-08,IRA,research,105756.76,conservative,0.0638,Low
+P002476,26,Under 30,20-40k,active,2021-07-08,IRA,healthcare,14934.32,aggressive,0.248,Low
+P002479,26,Under 30,40-60k,active,2022-01-10,403b,government,1764.95,moderate,0.9733,High
+P002480,38,30-39,40-60k,active,2013-02-26,401k,government,80493.9,aggressive,0.4468,Medium
+P002483,40,40-49,60-80k,active,2022-01-02,403b,research,17896.74,conservative,0.0037,Low
+P002488,62,60+,80-100k,active,2014-06-16,IRA,healthcare,93347.02,moderate,0.8298,High
+P002492,46,40-49,100k+,active,2013-09-20,401k,government,62924.8,aggressive,0.0587,Low
+P002498,23,Under 30,20-40k,active,2016-12-26,IRA,education,57626.23,aggressive,0.594,Medium
+P002501,64,60+,60-80k,active,2020-08-21,401k,research,28511.82,conservative,0.054,Low
+P002503,31,30-39,60-80k,active,2017-10-21,401k,government,56788.73,aggressive,0.0083,Low
+P002505,51,50-59,80-100k,active,2014-08-18,IRA,education,45579.9,moderate,0.0018,Low
+P002509,42,40-49,60-80k,active,2014-12-13,IRA,education,92626.06,moderate,0.0022,Low
+P002523,66,60+,80-100k,active,2020-10-26,403b,government,34168.03,conservative,0.0506,Low
+P002525,55,50-59,100k+,active,2021-09-23,403b,healthcare,32287.6,conservative,0.011,Low
+P002536,36,30-39,80-100k,active,2017-06-28,IRA,education,29891.17,moderate,0.0012,Low
+P002537,54,50-59,60-80k,active,2016-11-18,403b,government,71834.87,aggressive,0.0018,Low
+P002540,42,40-49,40-60k,active,2021-12-17,403b,healthcare,41411.17,aggressive,0.3397,Medium
+P002549,57,50-59,100k+,active,2016-09-07,IRA,research,27582.66,conservative,0.0106,Low
+P002570,26,Under 30,20-40k,active,2022-01-16,IRA,research,19494.63,moderate,0.1095,Low
+P002573,34,30-39,60-80k,active,2013-04-27,403b,research,105348.69,moderate,0.0176,Low
+P002579,22,Under 30,20-40k,active,2018-05-29,401k,government,35177.2,aggressive,0.6165,Medium
+P002581,42,40-49,80-100k,active,2020-12-26,401k,education,49315.91,moderate,0.0026,Low
+P002584,52,50-59,60-80k,active,2023-01-01,403b,government,20743.78,aggressive,0.0018,Low
+P002588,31,30-39,60-80k,active,2012-09-23,IRA,education,78984.84,moderate,0.0122,Low
+P002592,51,50-59,100k+,active,2015-08-29,401k,healthcare,73287.92,conservative,0.0019,Low
+P002596,41,40-49,80-100k,active,2020-05-02,401k,research,16973.21,conservative,0.0063,Low
+P002600,44,40-49,80-100k,active,2023-11-02,403b,research,5552.4,moderate,0.9609,High
+P002612,50,50-59,60-80k,active,2019-03-27,401k,research,40008.5,moderate,0.0018,Low
+P002616,37,30-39,80-100k,active,2017-07-21,IRA,education,69312.43,conservative,0.0029,Low
+P002624,64,60+,80-100k,active,2019-09-07,IRA,research,37862.68,conservative,0.0369,Low
+P002625,54,50-59,80-100k,active,2022-03-10,403b,government,17448.61,aggressive,0.0013,Low
+P002652,53,50-59,80-100k,active,2014-02-24,401k,government,63004.98,conservative,0.0041,Low
+P002655,49,40-49,100k+,active,2014-12-29,401k,education,69007.55,conservative,0.0003,Low
+P002656,61,60+,100k+,active,2013-03-11,401k,healthcare,85696.74,conservative,0.0251,Low
+P002667,37,30-39,80-100k,active,2018-05-31,IRA,healthcare,18204.52,conservative,0.0033,Low
+P002673,25,Under 30,20-40k,active,2014-07-23,IRA,education,38523.39,aggressive,0.1557,Low
+P002680,22,Under 30,20-40k,active,2014-02-24,401k,government,83797.07,moderate,0.2638,Low
+P002681,27,Under 30,20-40k,active,2021-01-18,IRA,education,29339.53,moderate,0.2439,Low
+P002684,36,30-39,40-60k,active,2023-07-30,401k,healthcare,5180.88,moderate,0.965,High
+P002686,44,40-49,60-80k,active,2018-06-14,IRA,research,57991.54,moderate,0.0418,Low
+P002697,63,60+,100k+,active,2018-03-22,IRA,healthcare,38691.89,conservative,0.0231,Low
+P002699,29,Under 30,20-40k,active,2020-06-11,401k,education,19183.53,aggressive,0.1499,Low
+P002701,52,50-59,100k+,active,2023-12-04,401k,healthcare,7890.4,aggressive,0.9733,High
+P002708,55,50-59,60-80k,active,2014-07-18,IRA,education,72572.04,moderate,0.0325,Low
+P002731,38,30-39,40-60k,active,2024-05-21,IRA,government,14335.51,conservative,0.1024,Low
+P002743,43,40-49,60-80k,active,2012-01-01,IRA,government,64524.25,aggressive,0.0324,Low
+P002746,67,60+,100k+,leave,2013-12-23,IRA,education,41207.51,moderate,0.0957,Low
+P002752,39,30-39,60-80k,active,2014-01-25,IRA,government,31459.33,moderate,0.0029,Low
+P002754,30,30-39,80-100k,active,2019-10-24,IRA,healthcare,23649.93,moderate,0.0103,Low
+P002761,57,50-59,60-80k,active,2012-02-22,IRA,government,109777.42,moderate,0.0063,Low
+P002766,58,50-59,60-80k,active,2020-03-24,IRA,education,33480.87,conservative,0.0268,Low
+P002767,31,30-39,80-100k,active,2018-08-07,IRA,education,42794.32,aggressive,0.0152,Low
+P002771,61,60+,100k+,active,2020-08-31,401k,education,30550.89,conservative,0.2413,Low
+P002772,30,30-39,40-60k,unknown,2024-07-27,IRA,education,1943.72,aggressive,0.9843,High
+P002775,62,60+,60-80k,active,2023-08-19,IRA,government,8203.67,conservative,0.9645,High
+P002777,58,50-59,100k+,active,2016-05-20,IRA,government,40501.91,moderate,0.0039,Low
+P002779,43,40-49,80-100k,active,2014-07-23,403b,government,59666.22,moderate,0.0021,Low
+P002784,30,30-39,60-80k,active,2024-11-25,401k,healthcare,17003.23,aggressive,0.0063,Low
+P002786,46,40-49,60-80k,active,2019-06-25,IRA,education,59227.46,conservative,0.0054,Low
+P002792,22,Under 30,40-60k,active,2023-07-13,IRA,education,20128.36,aggressive,0.1907,Low
+P002796,50,50-59,60-80k,active,2015-04-05,401k,healthcare,87444.22,moderate,0.0015,Low
+P002799,54,50-59,80-100k,active,2019-02-16,403b,government,29308.97,moderate,0.0076,Low
+P002812,39,30-39,80-100k,active,2014-08-14,IRA,government,69960.67,moderate,0.0031,Low
+P002816,30,30-39,60-80k,active,2024-04-07,IRA,education,15174.33,aggressive,0.005,Low
+P002821,48,40-49,80-100k,active,2022-10-24,401k,government,17821.65,conservative,0.0033,Low
+P002852,26,Under 30,20-40k,leave,2015-10-24,401k,healthcare,74076.62,moderate,0.0948,Low
+P002854,45,40-49,100k+,active,2023-11-30,IRA,healthcare,18847.17,aggressive,0.0081,Low
+P002856,54,50-59,80-100k,active,2013-12-01,403b,government,60237.68,conservative,0.0312,Low
+P002859,31,30-39,40-60k,active,2020-04-16,401k,education,19321.35,aggressive,0.1415,Low
+P002870,58,50-59,100k+,active,2020-01-25,401k,research,23754.82,conservative,0.0035,Low
+P002874,28,Under 30,20-40k,active,2013-05-29,IRA,government,88323.76,aggressive,0.2561,Low
+P002897,66,60+,80-100k,active,2022-12-12,401k,government,22242.07,conservative,0.1186,Low
+P002906,26,Under 30,20-40k,active,2018-09-05,IRA,research,40129.41,aggressive,0.5901,Medium
+P002912,33,30-39,80-100k,active,2016-05-17,403b,government,18656.02,aggressive,0.0031,Low
+P002913,64,60+,80-100k,active,2019-02-16,403b,healthcare,34137.93,conservative,0.0612,Low
+P002914,64,60+,60-80k,active,2023-07-26,401k,healthcare,21828.08,conservative,0.0744,Low
+P002915,42,40-49,40-60k,active,2014-05-12,IRA,government,64773.8,moderate,0.0659,Low
+P002920,38,30-39,40-60k,active,2013-11-07,403b,healthcare,35504.56,aggressive,0.0578,Low
+P002922,38,30-39,80-100k,active,2021-04-28,IRA,research,32635.25,moderate,0.01,Low
+P002932,43,40-49,80-100k,active,2016-03-10,401k,education,13985.27,moderate,0.0041,Low
+P002935,54,50-59,100k+,active,2018-01-07,IRA,government,32158.91,conservative,0.0062,Low
+P002939,45,40-49,100k+,active,2015-08-25,IRA,education,37876.74,moderate,0.0047,Low
+P002944,30,30-39,80-100k,active,2015-12-20,401k,government,41456.29,aggressive,0.0024,Low
+P002957,49,40-49,100k+,active,2013-03-29,IRA,education,83399.8,conservative,0.0021,Low
+P002959,46,40-49,100k+,active,2015-10-11,401k,healthcare,23492.03,moderate,0.0114,Low
+P002962,25,Under 30,20-40k,active,2015-05-19,IRA,education,61311.24,aggressive,0.1653,Low
+P002977,47,40-49,80-100k,active,2015-05-30,IRA,education,41914.37,aggressive,0.0015,Low
+P002980,55,50-59,80-100k,active,2022-02-13,401k,research,11779.93,moderate,0.0016,Low
+P002989,31,30-39,60-80k,active,2014-06-29,401k,education,64883.17,aggressive,0.0037,Low
+P002990,44,40-49,80-100k,active,2014-11-05,IRA,education,73986.7,aggressive,0.0058,Low
+P002992,39,30-39,80-100k,active,2019-12-17,401k,education,24634.92,moderate,0.0035,Low
+P002993,51,50-59,80-100k,active,2024-06-26,IRA,education,0.0,moderate,0.9956,High
+P003003,56,50-59,80-100k,active,2012-12-17,IRA,research,105993.13,conservative,0.0052,Low
+P003004,59,50-59,60-80k,active,2024-01-22,403b,research,13007.78,moderate,0.0069,Low
+P003021,29,Under 30,20-40k,active,2021-07-15,403b,healthcare,27733.78,moderate,0.131,Low
+P003028,66,60+,100k+,active,2022-02-01,401k,healthcare,22742.41,conservative,0.0601,Low
+P003029,22,Under 30,20-40k,active,2022-03-29,IRA,education,29307.24,moderate,0.0816,Low
+P003032,43,40-49,80-100k,active,2024-08-14,IRA,research,7471.26,aggressive,0.8378,High
+P003034,42,40-49,60-80k,active,2016-05-04,403b,government,78147.7,moderate,0.0077,Low
+P003040,50,50-59,80-100k,active,2017-02-08,IRA,education,71325.88,moderate,0.002,Low
+P003046,66,60+,100k+,active,2023-06-14,403b,research,14523.44,moderate,0.1513,Low
+P003057,38,30-39,40-60k,active,2016-05-31,IRA,research,21695.92,conservative,0.2604,Low
+P003058,57,50-59,80-100k,active,2012-06-22,403b,government,92503.08,conservative,0.0032,Low
+P003062,31,30-39,80-100k,active,2014-11-15,IRA,research,24775.83,moderate,0.0099,Low
+P003067,64,60+,80-100k,active,2024-06-28,403b,healthcare,17449.27,conservative,0.1174,Low
+P003075,40,40-49,80-100k,active,2019-06-12,401k,government,50248.18,aggressive,0.0022,Low
+P003079,53,50-59,80-100k,active,2022-12-30,IRA,healthcare,8254.79,conservative,0.99,High
+P003086,60,60+,60-80k,active,2019-08-04,401k,healthcare,18004.64,conservative,0.0132,Low
+P003095,32,30-39,80-100k,active,2017-05-28,IRA,education,48016.38,aggressive,0.0019,Low
+P003097,67,60+,100k+,active,2012-05-24,403b,government,103571.52,conservative,0.1468,Low
+P003102,29,Under 30,40-60k,active,2018-08-22,IRA,government,24868.88,moderate,0.0516,Low
+P003119,28,Under 30,40-60k,active,2023-11-10,401k,government,16134.49,aggressive,0.0594,Low
+P003120,65,60+,60-80k,active,2017-10-17,IRA,research,76466.97,moderate,0.0714,Low
+P003122,60,60+,60-80k,active,2023-03-01,403b,government,19833.3,conservative,0.0131,Low
+P003125,26,Under 30,20-40k,active,2021-04-28,403b,government,23514.26,aggressive,0.0616,Low
+P003127,36,30-39,80-100k,active,2016-12-24,403b,government,34029.42,moderate,0.0017,Low
+P003129,59,50-59,60-80k,active,2023-02-26,401k,government,17753.12,conservative,0.0051,Low
+P003164,43,40-49,60-80k,active,2013-06-06,403b,healthcare,73675.69,moderate,0.0005,Low
+P003170,57,50-59,100k+,active,2015-07-20,IRA,education,51783.47,conservative,0.0048,Low
+P003171,39,30-39,40-60k,active,2020-08-05,401k,government,13380.21,aggressive,0.086,Low
+P003172,26,Under 30,40-60k,active,2018-09-24,401k,education,17642.37,aggressive,0.0573,Low
+P003173,24,Under 30,20-40k,active,2013-01-03,403b,government,59296.13,aggressive,0.3308,Medium
+P003176,52,50-59,60-80k,active,2024-07-15,403b,government,4393.32,moderate,0.9726,High
+P003185,42,40-49,60-80k,active,2014-11-15,IRA,government,69018.84,aggressive,0.0016,Low
+P003186,41,40-49,60-80k,active,2012-01-11,IRA,education,62274.94,moderate,0.0048,Low
+P003191,45,40-49,60-80k,active,2022-12-11,403b,government,14228.81,moderate,0.0032,Low
+P003192,44,40-49,40-60k,active,2023-11-10,403b,research,20147.11,moderate,0.2176,Low
+P003196,44,40-49,80-100k,leave,2019-09-10,403b,research,34384.48,moderate,0.0025,Low
+P003197,63,60+,80-100k,active,2014-10-06,401k,healthcare,91863.43,conservative,0.0434,Low
+P003221,66,60+,60-80k,leave,2022-08-16,403b,government,19462.99,moderate,0.1116,Low
+P003227,56,50-59,100k+,active,2016-02-25,403b,government,33493.22,moderate,0.0014,Low
+P003231,40,40-49,60-80k,active,2015-02-25,401k,government,44567.99,moderate,0.0411,Low
+P003233,22,Under 30,20-40k,active,2022-01-03,403b,government,11152.1,moderate,0.2955,Low
+P003234,33,30-39,80-100k,active,2023-10-12,IRA,government,30860.73,moderate,0.0055,Low
+P003244,59,50-59,80-100k,active,2015-11-13,IRA,education,80002.46,moderate,0.002,Low
+P003246,35,30-39,60-80k,active,2020-03-10,403b,healthcare,41635.31,conservative,0.0033,Low
+P003253,33,30-39,80-100k,active,2020-10-03,403b,research,24111.26,aggressive,0.0029,Low
+P003260,38,30-39,80-100k,active,2021-09-27,IRA,education,23707.03,conservative,0.0058,Low
+P003262,35,30-39,80-100k,active,2020-02-10,403b,government,37054.73,conservative,0.023,Low
+P003263,24,Under 30,40-60k,active,2018-02-19,401k,government,50295.53,aggressive,0.0861,Low
+P003265,37,30-39,80-100k,active,2015-04-09,IRA,government,45178.58,moderate,0.0023,Low
+P003266,52,50-59,100k+,active,2014-07-23,401k,government,51945.81,moderate,0.0021,Low
+P003275,57,50-59,60-80k,active,2019-10-15,IRA,government,41180.95,moderate,0.0024,Low
+P003280,23,Under 30,20-40k,active,2023-06-05,401k,education,15457.46,aggressive,0.0931,Low
+P003282,28,Under 30,40-60k,active,2018-10-09,401k,education,56741.83,moderate,0.0934,Low
+P003287,46,40-49,80-100k,active,2024-04-11,IRA,research,13534.1,aggressive,0.0011,Low
+P003289,62,60+,80-100k,active,2018-07-01,IRA,education,26798.08,conservative,0.0712,Low
+P003300,42,40-49,80-100k,active,2018-11-22,IRA,research,21416.36,aggressive,0.0073,Low
+P003301,40,40-49,40-60k,active,2020-12-23,IRA,education,40234.8,moderate,0.1929,Low
+P003303,55,50-59,80-100k,leave,2017-06-05,IRA,government,41578.53,conservative,0.0052,Low
+P003304,58,50-59,60-80k,active,2016-04-02,IRA,research,70599.15,conservative,0.0039,Low
+P003310,32,30-39,60-80k,active,2020-03-25,IRA,government,13773.07,moderate,0.0038,Low
+P003314,42,40-49,40-60k,active,2016-11-06,IRA,government,36320.61,conservative,0.0606,Low
+P003315,32,30-39,60-80k,active,2015-12-16,403b,government,48753.11,moderate,0.0013,Low
+P003318,57,50-59,100k+,active,2021-12-31,IRA,education,37521.96,moderate,0.0016,Low
+P003346,39,30-39,80-100k,active,2015-11-17,IRA,government,69736.16,moderate,0.0021,Low
+P003348,57,50-59,100k+,active,2023-11-16,IRA,education,6222.62,moderate,0.988,High
+P003353,67,60+,60-80k,active,2015-11-27,IRA,research,18991.18,moderate,0.1406,Low
+P003362,59,50-59,80-100k,active,2021-08-22,IRA,education,42352.41,conservative,0.0042,Low
+P003363,63,60+,60-80k,active,2024-07-26,401k,government,0.0,conservative,0.9664,High
+P003364,61,60+,80-100k,active,2024-10-15,401k,education,19913.87,moderate,0.058,Low
+P003367,48,40-49,80-100k,active,2022-05-02,IRA,education,20956.09,moderate,0.002,Low
+P003368,34,30-39,80-100k,active,2017-01-02,IRA,research,29317.63,aggressive,0.0018,Low
+P003376,28,Under 30,20-40k,active,2012-12-20,403b,government,84155.04,moderate,0.1135,Low
+P003386,28,Under 30,20-40k,active,2015-07-06,403b,research,39660.72,aggressive,0.0626,Low
+P003391,50,50-59,100k+,active,2022-11-18,401k,government,11959.12,conservative,0.0022,Low
+P003404,44,40-49,40-60k,active,2014-03-25,403b,government,68199.0,moderate,0.0343,Low
+P003412,35,30-39,60-80k,active,2023-09-28,401k,healthcare,6522.41,conservative,0.9866,High
+P003413,40,40-49,40-60k,active,2013-04-02,IRA,education,30901.49,conservative,0.1515,Low
+P003415,38,30-39,80-100k,active,2021-07-09,403b,government,7820.96,aggressive,0.9982,High
+P003429,26,Under 30,40-60k,active,2019-10-02,IRA,government,42960.79,aggressive,0.1111,Low
+P003435,28,Under 30,20-40k,active,2023-07-10,401k,government,26745.91,aggressive,0.1028,Low
+P003436,28,Under 30,20-40k,active,2021-08-02,403b,research,33682.81,moderate,0.1889,Low
+P003446,50,50-59,80-100k,active,2018-06-12,403b,healthcare,61794.86,moderate,0.0025,Low
+P003449,30,30-39,40-60k,active,2023-11-19,IRA,education,26969.45,moderate,0.3555,Medium
+P003451,55,50-59,80-100k,active,2014-02-15,401k,education,83697.87,conservative,0.0031,Low
+P003458,33,30-39,60-80k,active,2015-09-15,IRA,government,82558.87,moderate,0.0022,Low
+P003460,37,30-39,40-60k,active,2013-11-19,401k,government,58433.38,conservative,0.2617,Low
+P003462,52,50-59,80-100k,active,2018-11-15,IRA,healthcare,21637.22,conservative,0.0056,Low
+P003467,43,40-49,80-100k,active,2015-06-23,403b,research,50723.88,conservative,0.0031,Low
+P003477,37,30-39,80-100k,active,2019-02-18,403b,healthcare,43065.18,moderate,0.006,Low
+P003487,31,30-39,80-100k,active,2024-06-26,IRA,education,10390.66,moderate,0.0327,Low
+P003489,22,Under 30,40-60k,active,2015-10-05,401k,government,42578.3,moderate,0.0737,Low
+P003491,48,40-49,80-100k,active,2020-04-21,IRA,government,15262.37,conservative,0.004,Low
+P003492,22,Under 30,40-60k,active,2015-04-12,403b,government,33419.62,aggressive,0.5297,Medium
+P003494,37,30-39,40-60k,active,2015-05-16,401k,government,82965.32,moderate,0.1436,Low
+P003496,45,40-49,80-100k,active,2016-04-24,IRA,education,59037.06,conservative,0.0046,Low
+P003497,31,30-39,80-100k,active,2019-12-04,403b,healthcare,35791.13,aggressive,0.0024,Low
+P003504,63,60+,80-100k,active,2022-01-08,403b,healthcare,33700.21,conservative,0.1074,Low
+P003507,29,Under 30,20-40k,active,2018-08-12,403b,healthcare,68716.05,aggressive,0.2725,Low
+P003516,54,50-59,100k+,active,2024-03-22,IRA,government,9679.51,moderate,0.9873,High
+P003528,27,Under 30,20-40k,active,2015-05-12,IRA,education,63057.48,moderate,0.5896,Medium
+P003535,30,30-39,60-80k,active,2014-06-15,IRA,government,50265.84,aggressive,0.0093,Low
+P003536,34,30-39,60-80k,active,2022-06-14,403b,research,14134.52,aggressive,0.0055,Low
+P003539,44,40-49,40-60k,active,2018-12-31,401k,healthcare,24502.59,conservative,0.0717,Low
+P003544,65,60+,60-80k,active,2020-08-15,403b,government,33683.06,conservative,0.0433,Low
+P003548,37,30-39,60-80k,active,2013-03-16,401k,government,47863.01,aggressive,0.0186,Low
+P003552,31,30-39,40-60k,active,2022-10-25,IRA,research,24954.06,aggressive,0.1113,Low
+P003558,38,30-39,60-80k,active,2019-06-08,IRA,research,29997.49,moderate,0.006,Low
+P003559,66,60+,60-80k,active,2016-01-21,IRA,research,49298.94,conservative,0.132,Low
+P003561,31,30-39,60-80k,active,2021-05-16,401k,government,26443.06,moderate,0.005,Low
+P003569,52,50-59,60-80k,active,2014-02-19,403b,government,40522.17,moderate,0.0014,Low
+P003573,39,30-39,40-60k,active,2014-01-29,IRA,research,35333.22,conservative,0.2929,Low
+P003574,50,50-59,80-100k,active,2016-11-12,IRA,education,51518.45,aggressive,0.0022,Low
+P003576,52,50-59,60-80k,active,2019-02-07,IRA,education,44734.25,aggressive,0.0102,Low
+P003579,45,40-49,60-80k,active,2022-04-25,IRA,healthcare,34052.76,moderate,0.0114,Low
+P003581,24,Under 30,40-60k,active,2016-04-23,403b,government,27186.34,aggressive,0.2814,Low
+P003590,67,60+,100k+,active,2022-05-18,401k,education,17262.14,moderate,0.1291,Low
+P003605,58,50-59,80-100k,active,2016-02-11,403b,healthcare,26751.94,conservative,0.0054,Low
+P003606,64,60+,60-80k,active,2022-01-15,403b,government,27350.56,conservative,0.309,Low
+P003607,46,40-49,60-80k,active,2012-01-27,401k,healthcare,98332.95,moderate,0.0007,Low
+P003610,45,40-49,80-100k,active,2015-04-21,IRA,education,48493.76,aggressive,0.0019,Low
+P003616,31,30-39,40-60k,active,2016-09-09,IRA,research,62488.35,aggressive,0.0761,Low
+P003617,54,50-59,80-100k,active,2015-06-18,IRA,education,57734.61,moderate,0.0046,Low
+P003631,57,50-59,80-100k,active,2013-09-25,403b,healthcare,72253.56,conservative,0.0056,Low
+P003639,59,50-59,60-80k,active,2012-06-21,403b,research,73625.89,conservative,0.0023,Low
+P003640,67,60+,100k+,active,2024-04-04,IRA,government,18494.12,moderate,0.1619,Low
+P003647,53,50-59,80-100k,active,2017-02-11,401k,government,33979.34,conservative,0.0047,Low
+P003661,55,50-59,100k+,active,2017-01-29,IRA,research,40553.72,conservative,0.0052,Low
+P003671,67,60+,100k+,active,2019-03-26,403b,government,55742.75,conservative,0.0463,Low
+P003676,22,Under 30,20-40k,active,2016-07-19,IRA,education,63429.82,aggressive,0.1114,Low
+P003679,66,60+,60-80k,active,2018-01-18,401k,government,52973.8,conservative,0.0521,Low
+P003683,48,40-49,60-80k,active,2020-02-09,401k,government,48087.78,conservative,0.0842,Low
+P003686,39,30-39,60-80k,active,2012-04-12,401k,government,105848.51,moderate,0.0019,Low
+P003690,42,40-49,40-60k,active,2018-07-25,403b,research,39925.23,aggressive,0.0765,Low
+P003696,42,40-49,40-60k,active,2022-02-14,IRA,education,17958.86,moderate,0.039,Low
+P003701,59,50-59,100k+,active,2017-12-25,403b,healthcare,37969.16,conservative,0.0045,Low
+P003704,43,40-49,80-100k,active,2019-04-24,403b,healthcare,36703.03,aggressive,0.0014,Low
+P003709,38,30-39,40-60k,leave,2023-04-21,403b,government,18665.95,conservative,0.2574,Low
+P003717,58,50-59,100k+,active,2022-07-03,IRA,education,27758.95,conservative,0.0271,Low
+P003719,58,50-59,100k+,active,2016-12-15,401k,government,81320.86,conservative,0.0019,Low
+P003724,49,40-49,80-100k,active,2019-02-25,401k,government,19387.36,aggressive,0.0271,Low
+P003725,57,50-59,60-80k,active,2015-09-23,401k,education,62953.46,conservative,0.0166,Low
+P003731,38,30-39,60-80k,active,2020-05-28,403b,government,11417.13,moderate,0.0129,Low
+P003740,64,60+,60-80k,active,2024-05-17,403b,healthcare,26661.91,moderate,0.185,Low
+P003741,54,50-59,80-100k,active,2019-08-05,401k,research,37838.31,moderate,0.0016,Low
+P003742,51,50-59,100k+,active,2014-09-16,IRA,research,27980.95,moderate,0.0039,Low
+P003749,48,40-49,80-100k,active,2017-03-24,IRA,government,48308.06,moderate,0.0023,Low
+P003759,67,60+,80-100k,active,2019-03-31,401k,government,27099.74,conservative,0.0441,Low
+P003760,45,40-49,60-80k,active,2020-01-22,401k,government,34505.33,moderate,0.3758,Medium
+P003761,27,Under 30,20-40k,active,2018-09-22,401k,research,20998.94,aggressive,0.1163,Low
+P003766,52,50-59,100k+,active,2019-02-12,403b,research,32556.86,moderate,0.0009,Low
+P003767,25,Under 30,20-40k,active,2015-03-17,IRA,research,19894.52,aggressive,0.0775,Low
+P003777,51,50-59,80-100k,active,2023-01-26,403b,government,13082.66,aggressive,0.0028,Low
+P003779,32,30-39,60-80k,active,2014-06-03,403b,research,43203.2,aggressive,0.0043,Low
+P003783,63,60+,60-80k,active,2017-07-21,IRA,education,23973.99,conservative,0.0846,Low
+P003786,22,Under 30,40-60k,active,2021-07-04,IRA,government,34352.44,moderate,0.3583,Medium
+P003787,27,Under 30,20-40k,active,2019-05-31,IRA,education,19277.9,aggressive,0.2764,Low
+P003789,56,50-59,100k+,active,2019-08-15,IRA,government,38784.46,moderate,0.0199,Low
+P003793,45,40-49,80-100k,active,2016-08-08,IRA,education,40082.19,moderate,0.0117,Low
+P003802,58,50-59,80-100k,active,2016-11-16,401k,healthcare,66885.49,conservative,0.0029,Low
+P003817,37,30-39,40-60k,active,2021-02-20,IRA,education,25917.86,moderate,0.0644,Low
+P003828,44,40-49,60-80k,active,2015-05-06,403b,government,58967.78,moderate,0.0099,Low
+P003838,31,30-39,40-60k,active,2024-03-24,IRA,government,13521.05,aggressive,0.3864,Medium
+P003839,38,30-39,40-60k,active,2017-09-18,IRA,research,56290.74,moderate,0.1053,Low
+P003847,25,Under 30,20-40k,active,2015-01-02,403b,government,48544.76,moderate,0.4207,Medium
+P003848,30,30-39,80-100k,active,2013-05-11,403b,government,35450.49,aggressive,0.0024,Low
+P003850,37,30-39,60-80k,active,2015-04-09,IRA,education,49831.64,moderate,0.003,Low
+P003854,51,50-59,80-100k,active,2019-04-10,IRA,healthcare,34013.75,moderate,0.0026,Low
+P003856,36,30-39,80-100k,active,2020-10-20,401k,healthcare,33069.03,aggressive,0.1421,Low
+P003857,37,30-39,80-100k,leave,2021-12-30,IRA,education,30983.02,moderate,0.0018,Low
+P003858,41,40-49,60-80k,active,2016-10-15,403b,government,46832.21,moderate,0.0069,Low
+P003861,41,40-49,60-80k,active,2021-06-25,403b,healthcare,28819.32,conservative,0.0011,Low
+P003862,49,40-49,80-100k,active,2022-12-24,401k,government,19547.74,conservative,0.0024,Low
+P003869,57,50-59,60-80k,active,2018-05-21,IRA,government,61835.93,conservative,0.0155,Low
+P003876,26,Under 30,40-60k,active,2024-11-05,IRA,education,21953.29,aggressive,0.0503,Low
+P003879,53,50-59,100k+,active,2014-01-22,IRA,government,80717.08,moderate,0.0026,Low
+P003881,41,40-49,40-60k,active,2021-03-16,403b,government,23538.34,conservative,0.2426,Low
+P003885,31,30-39,60-80k,active,2014-09-14,IRA,education,49607.37,moderate,0.0016,Low
+P003888,24,Under 30,40-60k,active,2017-06-24,IRA,education,75055.35,aggressive,0.5178,Medium
+P003894,48,40-49,100k+,active,2021-01-21,403b,government,29379.85,moderate,0.0014,Low
+P003898,53,50-59,60-80k,active,2022-03-26,IRA,education,33924.59,moderate,0.0031,Low
+P003900,65,60+,60-80k,active,2016-05-10,IRA,research,32330.58,conservative,0.0912,Low
+P003902,50,50-59,80-100k,active,2011-12-30,IRA,education,76474.95,moderate,0.0018,Low
+P003908,30,30-39,60-80k,active,2022-05-03,401k,government,13844.91,moderate,0.009,Low
+P003909,66,60+,60-80k,active,2015-05-20,IRA,healthcare,51001.27,conservative,0.126,Low
+P003910,51,50-59,60-80k,active,2012-07-10,401k,research,48685.28,conservative,0.0287,Low
+P003913,24,Under 30,40-60k,active,2024-01-28,401k,research,0.0,aggressive,0.9944,High
+P003915,32,30-39,60-80k,active,2012-04-13,403b,government,52033.47,moderate,0.0019,Low
+P003925,28,Under 30,20-40k,active,2016-02-04,IRA,healthcare,55703.59,moderate,0.1112,Low
+P003931,26,Under 30,20-40k,active,2013-07-17,401k,research,71153.22,moderate,0.2538,Low
+P003932,23,Under 30,40-60k,active,2023-08-14,401k,government,11952.14,aggressive,0.1188,Low
+P003936,24,Under 30,20-40k,active,2018-11-01,IRA,education,22270.54,moderate,0.4354,Medium
+P003937,65,60+,80-100k,active,2022-01-02,403b,government,28939.33,conservative,0.2154,Low
+P003939,23,Under 30,20-40k,active,2012-09-20,IRA,education,87865.27,aggressive,0.2738,Low
+P003944,35,30-39,60-80k,active,2019-12-01,IRA,education,39186.76,moderate,0.011,Low
+P003950,28,Under 30,40-60k,active,2015-07-09,403b,healthcare,81475.18,aggressive,0.1378,Low
+P003963,58,50-59,60-80k,leave,2019-03-03,403b,government,51483.56,conservative,0.0071,Low
+P003964,22,Under 30,20-40k,active,2016-12-05,IRA,education,65567.14,aggressive,0.6428,Medium
+P003968,56,50-59,80-100k,active,2017-09-12,403b,government,40159.78,conservative,0.0042,Low
+P003977,42,40-49,40-60k,active,2021-03-10,401k,education,21490.21,aggressive,0.0607,Low
+P003978,45,40-49,100k+,active,2016-08-16,403b,government,70937.96,moderate,0.0008,Low
+P003985,30,30-39,40-60k,active,2014-01-19,IRA,education,62215.14,moderate,0.0172,Low
+P003991,54,50-59,60-80k,active,2013-10-21,IRA,education,43583.72,moderate,0.0032,Low
+P003996,37,30-39,40-60k,active,2020-03-20,403b,government,44937.22,aggressive,0.0527,Low
+P004015,34,30-39,40-60k,active,2015-09-14,403b,government,43038.21,moderate,0.027,Low
+P004018,45,40-49,60-80k,active,2017-06-10,IRA,government,70297.59,moderate,0.0025,Low
+P004030,48,40-49,80-100k,active,2022-01-04,403b,research,9230.78,moderate,0.9772,High
+P004033,58,50-59,100k+,active,2016-06-22,IRA,government,33975.82,moderate,0.0039,Low
+P004035,23,Under 30,20-40k,active,2017-05-06,403b,government,48810.02,aggressive,0.3101,Low
+P004041,39,30-39,40-60k,active,2014-09-12,IRA,education,55852.95,conservative,0.2491,Low
+P004042,34,30-39,40-60k,active,2022-06-23,IRA,government,31245.24,aggressive,0.2067,Low
+P004046,41,40-49,40-60k,active,2024-02-01,401k,education,15052.01,aggressive,0.9475,High
+P004050,27,Under 30,20-40k,active,2022-11-09,401k,education,17041.69,aggressive,0.3262,Low
+P004054,49,40-49,80-100k,active,2018-08-31,IRA,healthcare,27241.2,moderate,0.0094,Low
+P004060,61,60+,60-80k,active,2017-01-20,403b,healthcare,40736.36,moderate,0.0228,Low
+P004066,63,60+,60-80k,active,2018-06-29,403b,healthcare,32249.53,conservative,0.0736,Low
+P004072,32,30-39,60-80k,active,2022-09-11,403b,government,10960.06,aggressive,0.0065,Low
+P004094,63,60+,100k+,active,2017-03-25,403b,government,38963.78,conservative,0.1293,Low
+P004100,29,Under 30,20-40k,active,2023-11-20,401k,education,13139.33,moderate,0.1221,Low
+P004102,24,Under 30,40-60k,active,2020-12-26,IRA,education,26643.66,moderate,0.3756,Medium
+P004104,44,40-49,80-100k,active,2024-04-24,IRA,education,22813.49,moderate,0.0041,Low
+P004107,54,50-59,80-100k,active,2019-07-01,IRA,government,31030.44,conservative,0.0038,Low
+P004108,47,40-49,80-100k,active,2016-08-13,401k,government,46504.39,moderate,0.002,Low
+P004110,30,30-39,80-100k,active,2013-08-16,401k,government,29334.29,moderate,0.0048,Low
+P004114,32,30-39,80-100k,active,2019-01-20,401k,education,36975.22,aggressive,0.0018,Low
+P004118,45,40-49,80-100k,active,2015-12-31,403b,government,69198.46,conservative,0.0024,Low
+P004120,32,30-39,60-80k,active,2012-12-11,401k,government,51042.31,aggressive,0.0079,Low
+P004130,61,60+,100k+,active,2013-09-26,403b,government,98000.83,conservative,0.072,Low
+P004131,48,40-49,100k+,active,2015-12-28,401k,research,72848.7,moderate,0.0011,Low
+P004132,24,Under 30,20-40k,active,2016-06-19,IRA,education,57907.98,moderate,0.3228,Low
+P004134,52,50-59,100k+,unknown,2024-01-21,IRA,education,10638.06,aggressive,0.0147,Low
+P004152,24,Under 30,40-60k,active,2013-12-29,403b,research,82717.83,aggressive,0.5068,Medium
+P004153,67,60+,100k+,active,2018-11-12,IRA,government,40468.75,conservative,0.0886,Low
+P004158,36,30-39,60-80k,active,2016-03-19,IRA,education,75224.73,moderate,0.0029,Low
+P004164,33,30-39,40-60k,active,2020-01-10,401k,education,31968.37,moderate,0.046,Low
+P004166,42,40-49,60-80k,active,2021-10-31,IRA,research,42243.8,conservative,0.064,Low
+P004170,53,50-59,60-80k,active,2020-01-05,IRA,government,36687.9,moderate,0.0031,Low
+P004171,52,50-59,60-80k,active,2023-11-04,IRA,healthcare,7548.82,conservative,0.897,High
+P004177,41,40-49,40-60k,active,2021-05-01,401k,healthcare,6669.39,conservative,0.9741,High
+P004180,55,50-59,100k+,active,2022-09-20,403b,healthcare,4161.2,conservative,0.9998,High
+P004184,28,Under 30,20-40k,active,2014-01-28,IRA,government,71683.09,moderate,0.0718,Low
+P004188,29,Under 30,40-60k,active,2022-03-23,401k,research,14004.52,aggressive,0.2531,Low
+P004203,47,40-49,80-100k,active,2013-11-06,401k,research,62389.98,moderate,0.0023,Low
+P004213,53,50-59,100k+,active,2015-09-18,403b,research,51211.75,moderate,0.001,Low
+P004216,42,40-49,80-100k,active,2020-01-23,401k,research,38615.85,aggressive,0.0011,Low
+P004217,60,60+,80-100k,active,2024-01-04,401k,government,2645.61,conservative,0.9992,High
+P004233,35,30-39,60-80k,active,2020-06-20,401k,government,18667.42,moderate,0.1663,Low
+P004234,64,60+,100k+,active,2016-05-01,403b,research,42815.47,conservative,0.3175,Low
+P004239,53,50-59,100k+,active,2016-09-19,401k,education,77657.24,moderate,0.0019,Low
+P004241,65,60+,80-100k,active,2014-04-13,IRA,healthcare,47929.46,conservative,0.285,Low
+P004242,27,Under 30,40-60k,active,2012-01-29,IRA,healthcare,34417.24,aggressive,0.0577,Low
+P004243,24,Under 30,20-40k,unknown,2016-06-28,IRA,education,59909.74,aggressive,0.1927,Low
+P004248,49,40-49,100k+,active,2014-10-09,IRA,government,40705.31,moderate,0.0047,Low
+P004253,24,Under 30,20-40k,active,2021-03-20,401k,government,35616.93,aggressive,0.0764,Low
+P004254,56,50-59,60-80k,active,2023-01-04,403b,government,7665.86,conservative,0.9811,High
+P004260,57,50-59,80-100k,active,2020-03-29,IRA,research,15924.3,moderate,0.0027,Low
+P004268,50,50-59,60-80k,active,2016-04-06,401k,government,56814.45,moderate,0.004,Low
+P004269,49,40-49,100k+,active,2015-10-22,403b,government,21783.78,aggressive,0.0048,Low
+P004270,60,60+,100k+,active,2012-02-17,401k,government,35572.17,conservative,0.0026,Low
+P004271,46,40-49,80-100k,active,2024-03-23,401k,government,18988.34,moderate,0.0036,Low
+P004273,64,60+,60-80k,active,2013-01-06,401k,government,89187.09,conservative,0.0482,Low
+P004281,32,30-39,40-60k,active,2014-07-28,IRA,education,50789.43,aggressive,0.1798,Low
+P004282,54,50-59,80-100k,active,2012-03-04,403b,government,68334.28,moderate,0.0016,Low
+P004283,40,40-49,60-80k,active,2021-10-14,IRA,education,19905.83,moderate,0.0038,Low
+P004285,34,30-39,40-60k,active,2019-12-21,IRA,government,40662.63,aggressive,0.0381,Low
+P004288,37,30-39,80-100k,active,2014-12-20,403b,government,56492.67,moderate,0.0012,Low
+P004293,50,50-59,80-100k,active,2019-03-18,403b,government,14880.34,moderate,0.004,Low
+P004295,46,40-49,100k+,active,2021-03-15,IRA,healthcare,25467.12,moderate,0.0088,Low
+P004298,67,60+,100k+,active,2016-03-02,403b,government,45728.12,moderate,0.0746,Low
+P004303,25,Under 30,40-60k,active,2024-04-18,IRA,education,9451.51,moderate,0.9984,High
+P004304,58,50-59,80-100k,active,2021-01-25,IRA,education,16815.94,moderate,0.0017,Low
+P004316,66,60+,60-80k,active,2013-02-18,403b,government,77828.86,conservative,0.0671,Low
+P004329,28,Under 30,20-40k,active,2023-02-26,IRA,research,14375.89,aggressive,0.542,Medium
+P004335,67,60+,60-80k,active,2015-11-05,403b,healthcare,50934.79,conservative,0.4265,Medium
+P004336,49,40-49,100k+,active,2024-11-03,IRA,education,19842.55,moderate,0.0049,Low
+P004340,61,60+,60-80k,active,2022-10-08,401k,healthcare,25726.18,conservative,0.0534,Low
+P004347,58,50-59,100k+,active,2024-06-12,IRA,research,21150.95,conservative,0.006,Low
+P004360,50,50-59,100k+,active,2019-06-01,401k,research,49589.04,moderate,0.0033,Low
+P004363,49,40-49,80-100k,active,2022-02-11,403b,healthcare,24974.93,aggressive,0.0067,Low
+P004375,64,60+,80-100k,active,2016-04-08,401k,government,63511.21,conservative,0.0407,Low
+P004387,25,Under 30,20-40k,active,2015-05-15,401k,government,78122.17,aggressive,0.2025,Low
+P004390,53,50-59,80-100k,unknown,2013-01-07,401k,government,102210.57,moderate,0.0017,Low
+P004391,43,40-49,60-80k,active,2015-09-22,403b,government,79379.5,moderate,0.001,Low
+P004393,26,Under 30,40-60k,active,2017-02-26,403b,research,64913.32,aggressive,0.0673,Low
+P004394,43,40-49,40-60k,active,2022-01-15,403b,government,15176.33,conservative,0.1897,Low
+P004405,64,60+,80-100k,active,2017-02-05,IRA,healthcare,18993.42,conservative,0.0747,Low
+P004406,51,50-59,100k+,active,2018-11-10,401k,healthcare,26980.54,aggressive,0.0092,Low
+P004415,57,50-59,60-80k,active,2017-11-26,401k,education,26302.11,moderate,0.0043,Low
+P004416,54,50-59,80-100k,active,2016-07-15,401k,healthcare,41704.27,conservative,0.003,Low
+P004417,50,50-59,100k+,active,2020-10-14,401k,healthcare,26588.38,conservative,0.0072,Low
+P004420,54,50-59,60-80k,active,2014-01-17,IRA,education,39155.41,conservative,0.003,Low
+P004421,28,Under 30,40-60k,active,2019-05-17,IRA,research,44041.92,moderate,0.3108,Low
+P004444,24,Under 30,40-60k,unknown,2019-04-18,IRA,research,16884.27,aggressive,0.03,Low
+P004449,63,60+,80-100k,leave,2015-03-06,IRA,government,31143.76,conservative,0.0561,Low
+P004454,30,30-39,60-80k,active,2018-12-15,IRA,education,26447.74,moderate,0.0129,Low
+P004460,26,Under 30,40-60k,active,2013-02-01,401k,government,50162.96,aggressive,0.1305,Low
+P004462,66,60+,100k+,active,2012-09-13,403b,government,20258.5,conservative,0.113,Low
+P004468,28,Under 30,20-40k,active,2016-12-06,IRA,government,21407.95,aggressive,0.3357,Medium
+P004478,61,60+,80-100k,active,2021-05-22,401k,government,22355.51,conservative,0.0398,Low
+P004480,47,40-49,60-80k,active,2012-01-03,403b,government,83919.61,conservative,0.0188,Low
+P004481,25,Under 30,40-60k,active,2021-11-09,403b,government,23508.06,aggressive,0.5846,Medium
+P004482,39,30-39,80-100k,active,2024-03-20,401k,research,4997.65,aggressive,0.9792,High
+P004487,26,Under 30,20-40k,active,2015-06-28,IRA,government,65439.98,moderate,0.0653,Low
+P004497,50,50-59,60-80k,active,2024-08-05,403b,government,8070.13,conservative,0.9782,High
+P004519,43,40-49,60-80k,active,2014-02-02,401k,government,80975.86,conservative,0.0027,Low
+P004520,49,40-49,100k+,active,2023-11-16,403b,research,17757.48,moderate,0.0014,Low
+P004536,44,40-49,80-100k,active,2022-05-19,403b,healthcare,21715.65,conservative,0.0058,Low
+P004541,24,Under 30,40-60k,active,2023-08-08,401k,government,0.0,aggressive,0.9971,High
+P004548,37,30-39,40-60k,active,2014-04-06,401k,government,101772.58,moderate,0.4396,Medium
+P004555,33,30-39,40-60k,active,2019-02-04,401k,education,41101.51,aggressive,0.0651,Low
+P004556,48,40-49,100k+,active,2022-04-23,401k,government,6615.03,moderate,0.9995,High
+P004566,38,30-39,80-100k,active,2020-02-15,403b,research,57007.46,moderate,0.0016,Low
+P004567,32,30-39,60-80k,active,2020-04-15,403b,healthcare,10731.38,aggressive,0.0029,Low
+P004584,62,60+,60-80k,active,2019-05-21,401k,government,51119.51,conservative,0.0186,Low
+P004587,62,60+,60-80k,active,2015-09-16,IRA,education,66070.33,conservative,0.0874,Low
+P004591,49,40-49,100k+,active,2014-03-11,401k,education,71656.15,moderate,0.0003,Low
+P004592,37,30-39,60-80k,active,2015-12-08,IRA,education,51227.05,aggressive,0.0036,Low
+P004597,25,Under 30,40-60k,active,2014-07-01,403b,healthcare,67371.67,aggressive,0.0639,Low
+P004608,26,Under 30,20-40k,active,2019-01-31,401k,education,41190.78,aggressive,0.5043,Medium
+P004609,38,30-39,60-80k,active,2021-01-26,401k,research,14707.68,moderate,0.0025,Low
+P004613,63,60+,80-100k,active,2020-03-29,401k,government,6575.86,conservative,0.9926,High
+P004619,28,Under 30,40-60k,active,2023-06-22,IRA,education,20555.6,aggressive,0.4824,Medium
+P004620,62,60+,60-80k,active,2021-04-23,403b,research,32087.78,moderate,0.049,Low
+P004623,63,60+,100k+,active,2018-12-26,403b,government,22473.16,conservative,0.018,Low
+P004624,59,50-59,100k+,active,2022-12-25,401k,government,31735.91,conservative,0.0026,Low
+P004625,36,30-39,80-100k,active,2016-12-28,IRA,education,79167.9,conservative,0.0032,Low
+P004630,38,30-39,80-100k,active,2019-10-28,401k,government,31148.23,moderate,0.0033,Low
+P004634,53,50-59,80-100k,active,2024-03-17,403b,healthcare,8110.27,moderate,0.99,High
+P004645,33,30-39,80-100k,active,2016-07-29,IRA,government,54506.04,moderate,0.0038,Low
+P004647,61,60+,80-100k,active,2019-05-04,401k,research,12926.81,conservative,0.0698,Low
+P004662,22,Under 30,20-40k,active,2012-06-27,IRA,education,92993.13,aggressive,0.3635,Medium
+P004671,66,60+,80-100k,active,2023-08-09,IRA,education,18431.11,conservative,0.1699,Low
+P004672,61,60+,80-100k,active,2012-11-20,IRA,healthcare,57262.96,moderate,0.0649,Low
+P004678,40,40-49,40-60k,active,2015-09-16,401k,government,74734.84,conservative,0.0551,Low
+P004685,25,Under 30,40-60k,active,2014-09-04,IRA,education,49197.87,aggressive,0.0334,Low
+P004692,30,30-39,40-60k,active,2018-06-06,IRA,research,20470.91,moderate,0.4339,Medium
+P004693,54,50-59,60-80k,active,2020-08-20,403b,government,18367.86,moderate,0.0118,Low
+P004694,37,30-39,80-100k,active,2016-06-12,403b,government,52326.22,conservative,0.0288,Low
+P004696,67,60+,100k+,active,2018-04-09,401k,government,61028.54,moderate,0.0456,Low
+P004698,46,40-49,60-80k,active,2015-07-24,401k,education,62888.12,moderate,0.0008,Low
+P004706,41,40-49,80-100k,active,2023-04-25,401k,healthcare,26503.48,conservative,0.0028,Low
+P004730,58,50-59,60-80k,active,2022-08-12,IRA,government,23932.63,moderate,0.0032,Low
+P004733,43,40-49,80-100k,active,2014-09-09,IRA,education,90670.53,moderate,0.0037,Low
+P004734,63,60+,100k+,active,2013-02-27,IRA,government,32245.44,conservative,0.0261,Low
+P004735,38,30-39,60-80k,active,2024-11-08,401k,education,7839.83,conservative,0.9159,High
+P004740,34,30-39,80-100k,active,2018-08-17,IRA,healthcare,13682.84,moderate,0.0025,Low
+P004742,44,40-49,40-60k,active,2015-11-12,IRA,education,74090.98,moderate,0.0456,Low
+P004744,29,Under 30,20-40k,active,2015-08-04,IRA,education,58356.84,moderate,0.0818,Low
+P004746,26,Under 30,40-60k,active,2015-04-14,403b,government,43856.28,aggressive,0.1414,Low
+P004747,50,50-59,60-80k,active,2020-04-03,IRA,healthcare,21222.33,moderate,0.1921,Low
+P004749,41,40-49,60-80k,active,2024-03-18,IRA,healthcare,16701.91,moderate,0.0017,Low
+P004752,50,50-59,80-100k,active,2017-07-04,401k,government,30843.2,aggressive,0.001,Low
+P004755,31,30-39,60-80k,active,2019-11-14,403b,government,25632.75,moderate,0.0018,Low
+P004757,47,40-49,60-80k,active,2014-09-25,401k,education,36596.55,moderate,0.0018,Low
+P004758,49,40-49,80-100k,active,2012-04-27,IRA,education,62379.84,conservative,0.002,Low
+P004766,25,Under 30,20-40k,active,2017-11-18,403b,government,60408.59,moderate,0.1896,Low
+P004772,30,30-39,40-60k,active,2017-08-26,401k,research,39519.31,aggressive,0.2869,Low
+P004773,27,Under 30,40-60k,active,2020-07-20,403b,government,34328.49,aggressive,0.0515,Low
+P004776,65,60+,60-80k,active,2017-10-29,401k,healthcare,64905.09,moderate,0.0803,Low
+P004777,38,30-39,80-100k,active,2021-11-24,401k,healthcare,36024.94,moderate,0.0019,Low
+P004779,40,40-49,80-100k,active,2017-10-26,403b,research,22777.62,moderate,0.0025,Low
+P004780,33,30-39,40-60k,active,2020-04-05,IRA,government,20186.66,aggressive,0.1324,Low
+P004783,28,Under 30,20-40k,active,2023-09-13,403b,healthcare,7625.28,aggressive,0.9793,High
+P004784,47,40-49,80-100k,active,2022-07-12,403b,government,11894.83,conservative,0.0163,Low
+P004791,50,50-59,80-100k,active,2018-09-23,403b,government,38308.52,moderate,0.0026,Low
+P004797,48,40-49,60-80k,active,2012-02-28,IRA,government,94202.43,conservative,0.0159,Low
+P004798,54,50-59,60-80k,active,2022-04-08,IRA,education,12345.08,conservative,0.0419,Low
+P004802,49,40-49,60-80k,active,2016-03-04,IRA,education,55130.66,aggressive,0.0026,Low
+P004807,58,50-59,80-100k,active,2021-11-20,403b,government,35199.65,conservative,0.0026,Low
+P004810,28,Under 30,40-60k,active,2012-11-26,401k,government,52278.18,aggressive,0.1779,Low
+P004812,56,50-59,80-100k,active,2023-06-25,403b,healthcare,17808.24,moderate,0.0016,Low
+P004816,36,30-39,60-80k,active,2013-02-10,IRA,healthcare,98068.42,moderate,0.0106,Low
+P004825,42,40-49,80-100k,active,2019-11-25,403b,healthcare,28351.53,aggressive,0.0017,Low
+P004829,35,30-39,40-60k,active,2013-01-09,IRA,research,73219.63,aggressive,0.0726,Low
+P004831,42,40-49,60-80k,active,2019-06-17,IRA,education,17902.73,moderate,0.0054,Low
+P004836,52,50-59,100k+,active,2015-05-01,IRA,education,31072.27,moderate,0.0039,Low
+P004839,57,50-59,80-100k,active,2024-05-16,IRA,education,15250.73,conservative,0.0056,Low
+P004845,63,60+,60-80k,active,2018-06-21,403b,government,44081.37,conservative,0.0568,Low
+P004847,38,30-39,40-60k,active,2020-10-14,IRA,research,46197.99,moderate,0.0563,Low
+P004852,32,30-39,60-80k,active,2022-10-07,IRA,research,22967.52,moderate,0.0188,Low
+P004854,48,40-49,100k+,active,2020-05-15,403b,research,17776.66,conservative,0.0027,Low
+P004858,44,40-49,60-80k,active,2020-10-09,IRA,research,43581.99,conservative,0.0018,Low
+P004863,60,60+,60-80k,active,2015-04-08,401k,government,30732.21,moderate,0.0074,Low
+P004876,34,30-39,60-80k,active,2022-04-25,401k,government,28881.79,aggressive,0.0033,Low
+P004880,47,40-49,80-100k,active,2023-03-24,IRA,research,13990.55,moderate,0.003,Low
+P004883,30,30-39,80-100k,active,2015-01-02,IRA,research,67774.69,aggressive,0.0094,Low
+P004886,33,30-39,40-60k,active,2014-11-04,403b,healthcare,29931.59,moderate,0.0318,Low
+P004887,58,50-59,80-100k,active,2024-06-27,401k,government,0.0,conservative,0.9753,High
+P004896,40,40-49,80-100k,active,2018-06-02,IRA,government,52228.51,aggressive,0.0027,Low
+P004899,23,Under 30,20-40k,active,2017-04-19,401k,government,33714.69,aggressive,0.062,Low
+P004901,58,50-59,80-100k,active,2017-03-21,IRA,healthcare,26468.94,conservative,0.0045,Low
+P004907,44,40-49,40-60k,active,2018-07-15,IRA,education,44577.73,moderate,0.0488,Low
+P004910,23,Under 30,20-40k,active,2014-01-08,IRA,healthcare,71302.16,aggressive,0.0519,Low
+P004911,64,60+,80-100k,active,2024-12-01,403b,government,15322.65,conservative,0.062,Low
+P004913,35,30-39,60-80k,active,2015-05-17,IRA,research,36661.52,conservative,0.0086,Low
+P004914,46,40-49,100k+,active,2020-06-19,401k,government,34268.62,moderate,0.0017,Low
+P004917,23,Under 30,20-40k,active,2019-10-07,IRA,education,33979.43,aggressive,0.4561,Medium
+P004921,45,40-49,80-100k,active,2014-08-16,401k,healthcare,36764.56,aggressive,0.0014,Low
+P004924,65,60+,100k+,active,2020-02-12,401k,government,23956.17,conservative,0.0587,Low
+P004927,23,Under 30,20-40k,active,2018-12-06,401k,research,38784.45,moderate,0.1775,Low
+P004928,62,60+,80-100k,active,2013-08-07,IRA,research,94329.19,moderate,0.5448,Medium
+P004929,29,Under 30,20-40k,active,2023-12-30,403b,government,9837.86,aggressive,0.9948,High
+P004936,43,40-49,60-80k,active,2020-10-15,401k,government,39778.12,conservative,0.0016,Low
+P004937,46,40-49,80-100k,active,2018-08-31,IRA,education,51353.98,aggressive,0.0017,Low
+P004941,28,Under 30,20-40k,active,2012-10-15,IRA,education,78139.6,aggressive,0.0926,Low
+P004947,59,50-59,100k+,active,2013-07-21,IRA,healthcare,91138.7,moderate,0.0161,Low
+P004950,42,40-49,40-60k,active,2015-05-26,403b,research,60219.04,moderate,0.1663,Low
+P004962,48,40-49,60-80k,leave,2017-05-02,401k,government,56674.58,aggressive,0.0023,Low
+P004968,62,60+,80-100k,active,2021-08-27,IRA,healthcare,30814.4,conservative,0.0931,Low
+P004969,63,60+,80-100k,active,2017-03-17,403b,research,59680.32,conservative,0.1004,Low
+P004976,26,Under 30,20-40k,active,2020-08-27,403b,government,27288.41,aggressive,0.0809,Low
+P004987,22,Under 30,20-40k,active,2019-08-31,403b,research,21625.25,aggressive,0.1443,Low
+P004993,42,40-49,60-80k,active,2021-01-05,IRA,government,14382.42,conservative,0.0224,Low
+P004994,40,40-49,60-80k,active,2018-03-03,403b,government,32598.67,moderate,0.0025,Low
+P004995,22,Under 30,40-60k,active,2012-11-18,IRA,education,63696.94,moderate,0.0613,Low

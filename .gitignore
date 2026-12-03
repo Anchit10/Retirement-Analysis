@@ -28,13 +28,13 @@ wheels/
 *.ipynb
 
 # Logs
-logs/*.log
+backend/logs/*.log
 
 # Data
-data/raw/*.csv
-data/raw/*.db
-data/processed/*.csv
-data/processed/*.parquet
+backend/data/raw/*.csv
+backend/data/raw/*.db
+backend/data/processed/*.csv
+backend/data/processed/*.parquet
 
 # Models
 *.pkl
@@ -52,5 +52,12 @@ data/processed/*.parquet
 Thumbs.db
 
 # Reports
-reports/*.png
-reports/*.pdf
+backend/reports/*.png
+backend/reports/*.pdf
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
